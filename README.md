@@ -106,7 +106,7 @@ dotnet --list-sdks
 ### 2. Projeyi indirin
 
 ```bash
-git clone <bu deponun bağlantısı>
+git clone https://github.com/caglarsapmaz/deprem-cantasi.git
 ```
 
 ```bash
