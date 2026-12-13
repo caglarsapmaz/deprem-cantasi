@@ -1,0 +1,38 @@
+[
+  {
+    "Id": "202b0823-0aad-4c3f-8ca0-523faab6b4d0",
+    "Ad": "Su 1,5 L",
+    "Kategori": "Su",
+    "Miktar": 6,
+    "SonKullanmaTarihi": "2027-02-01T00:00:00",
+    "Not": "",
+    "EklenmeTarihi": "2026-12-14T00:21:19.436271+03:00"
+  },
+  {
+    "Id": "76f97342-27d2-4a53-9aa0-4c97cd0a47c0",
+    "Ad": "Ağrı kesici ilaç",
+    "Kategori": "İlk yardım ve ilaç",
+    "Miktar": 2,
+    "SonKullanmaTarihi": "2026-12-01T00:00:00",
+    "Not": "",
+    "EklenmeTarihi": "2026-12-14T00:21:35.813327+03:00"
+  },
+  {
+    "Id": "a6ef12b6-3401-421d-9d41-381b63d1b861",
+    "Ad": "Konserve ton balığı",
+    "Kategori": "Gıda",
+    "Miktar": 8,
+    "SonKullanmaTarihi": "2026-12-28T00:00:00",
+    "Not": "Çantanın yan gözünde",
+    "EklenmeTarihi": "2026-12-14T00:21:45.564176+03:00"
+  },
+  {
+    "Id": "39c15fd3-9637-49df-aea2-e9ab199337c6",
+    "Ad": "El feneri",
+    "Kategori": "Pil ve aydınlatma",
+    "Miktar": 1,
+    "SonKullanmaTarihi": null,
+    "Not": "",
+    "EklenmeTarihi": "2026-12-14T00:21:55.221695+03:00"
+  }
+]

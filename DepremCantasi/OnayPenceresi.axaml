@@ -1,0 +1,20 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="DepremCantasi.OnayPenceresi"
+        Title="Silme onayı"
+        Width="420"
+        SizeToContent="Height"
+        CanResize="False"
+        WindowStartupLocation="CenterOwner"
+        Background="White">
+
+    <StackPanel Margin="24" Spacing="14">
+        <TextBlock x:Name="SoruMetni" FontSize="16" FontWeight="SemiBold" TextWrapping="Wrap" />
+        <TextBlock x:Name="AciklamaMetni" Foreground="#6B7280" TextWrapping="Wrap" />
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8" Margin="0,6,0,0">
+            <Button x:Name="VazgecButonu" Classes="dugme" Content="Vazgeç" IsCancel="True" Click="VazgecButonu_Click" />
+            <Button x:Name="EvetButonu" Content="Evet, sil" Classes="dugme tehlike" Click="EvetButonu_Click" />
+        </StackPanel>
+    </StackPanel>
+</Window>
