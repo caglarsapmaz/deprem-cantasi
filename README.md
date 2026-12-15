@@ -108,7 +108,7 @@ Kayıtlar kullanıcının **Belgeler** klasöründeki şu dosyaya yazılır:
 | Windows | `C:\Users\<kullanıcı>\Documents\DepremCantasi\urunler.json` |
 | macOS / Linux | `~/Documents/DepremCantasi/urunler.json` |
 
-Dosyanın tam yolu pencerenin en altında yazar; **JSON dosyasını aç** butonu dosyayı varsayılan programla açar.
+Dosyanın tam yolu pencerenin en altında yazar; **JSON dosyasını aç** butonu dosyayı VS Code kuruluysa onda, değilse işletim sisteminin varsayılan programıyla açar.
 
 **İlk açılışta veri nasıl yükleniyor?** `MainWindow` kurucusu `new UrunDeposu(...)` nesnesini oluşturur,
 depo da kurucusunda `Yukle()` metodunu çağırır:

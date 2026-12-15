@@ -483,14 +483,68 @@ public partial class MainWindow : Window
             return;
         }
 
+        // Önce VS Code'da açmayı dene; kurulu değilse işletim sisteminin varsayılan programına düş.
+        if (VsCodeIleAc(depo.DosyaYolu))
+        {
+            MesajGoster("JSON dosyası VS Code'da açıldı.", MesajTuru.Bilgi);
+            return;
+        }
+
         try
         {
-            // Dosyayı işletim sisteminin varsayılan programıyla açar.
             Process.Start(new ProcessStartInfo(depo.DosyaYolu) { UseShellExecute = true });
         }
         catch (Exception ex)
         {
             MesajGoster("Dosya açılamadı: " + ex.Message, MesajTuru.Hata);
+        }
+    }
+
+    /// <summary>
+    /// Dosyayı VS Code ile açmayı dener. VS Code bulunamazsa false döner.
+    /// macOS'ta uygulamayı paket kimliğiyle (com.microsoft.VSCode) arar; böylece VS Code
+    /// Uygulamalar klasöründe olmasa da bulunur. Windows ve Linux'ta "code" komutunu kullanır.
+    /// </summary>
+    private static bool VsCodeIleAc(string dosyaYolu)
+    {
+        try
+        {
+            ProcessStartInfo bilgi;
+            if (OperatingSystem.IsMacOS())
+            {
+                bilgi = new ProcessStartInfo("open");
+                bilgi.ArgumentList.Add("-b");
+                bilgi.ArgumentList.Add("com.microsoft.VSCode");
+                bilgi.ArgumentList.Add(dosyaYolu);
+            }
+            else if (OperatingSystem.IsWindows())
+            {
+                // "code" aslında code.cmd betiği olduğu için cmd üzerinden çalıştırılır.
+                bilgi = new ProcessStartInfo("cmd.exe");
+                bilgi.ArgumentList.Add("/c");
+                bilgi.ArgumentList.Add("code");
+                bilgi.ArgumentList.Add(dosyaYolu);
+            }
+            else
+            {
+                bilgi = new ProcessStartInfo("code");
+                bilgi.ArgumentList.Add(dosyaYolu);
+            }
+            bilgi.UseShellExecute = false;
+            bilgi.CreateNoWindow = true;
+            bilgi.RedirectStandardError = true; // "uygulama bulunamadı" mesajı ekrana basılmasın
+
+            using Process? islem = Process.Start(bilgi);
+            if (islem == null)
+                return false;
+            // Bu komutlar VS Code'u başlatıp hemen döner; 0 dışındaki çıkış kodu "bulunamadı" demektir.
+            if (!islem.WaitForExit(5000))
+                return true; // hâlâ çalışıyorsa VS Code açılıyor demektir
+            return islem.ExitCode == 0;
+        }
+        catch (Exception)
+        {
+            return false; // komut yoksa (ör. Linux'ta "code" kurulu değil) varsayılan programa düşülür
         }
     }
 }
