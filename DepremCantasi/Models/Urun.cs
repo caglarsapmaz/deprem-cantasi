@@ -1,5 +1,6 @@
 using System.Text.Json.Serialization;
 using Avalonia.Media;
+using Avalonia.Media.Imaging;
 
 namespace DepremCantasi.Models;
 
@@ -21,6 +22,64 @@ public class Urun
 
     public string Not { get; set; } = "";
     public DateTime EklenmeTarihi { get; set; } = DateTime.Now;
+
+    // Ürünün fotoğrafı: JSON dosyasının yanındaki "fotograflar" klasöründe <Id>.jpg gibi bir dosya.
+    // JSON'a resmin kendisi değil, yalnızca dosya adı yazılır. Fotoğraf yoksa null.
+    public string? Fotograf { get; set; }
+
+    // Fotoğrafın nereden geldiği: kütüphane, Wikipedia/Commons ya da kullanıcının kendi fotoğrafı.
+    public string? FotografKaynagi { get; set; }
+
+    // Fotoğraf dosyasının tam yolu; depo doldurur, JSON'a yazılmaz.
+    [JsonIgnore]
+    public string? FotografTamYolu { get; set; }
+
+    private Bitmap? resim;
+    private bool resimYuklendi;
+
+    /// <summary>
+    /// Listede gösterilecek küçük resim. İlk istendiğinde dosyadan okunur ve saklanır.
+    /// Dosya yoksa ya da bozuksa null döner; o zaman listede kategori ikonu görünür.
+    /// </summary>
+    [JsonIgnore]
+    public Bitmap? Resim
+    {
+        get
+        {
+            if (!resimYuklendi)
+            {
+                resimYuklendi = true;
+                resim = ResimOku(FotografTamYolu, 96);
+            }
+            return resim;
+        }
+    }
+
+    [JsonIgnore]
+    public bool ResimYok => Resim == null;
+
+    /// <summary>Fotoğraf değişince eski küçük resmin unutulması için çağrılır.</summary>
+    public void ResmiYenile()
+    {
+        resimYuklendi = false;
+        resim = null;
+    }
+
+    /// <summary>Resim dosyasını verilen genişliğe küçülterek okur; okunamazsa null döner.</summary>
+    public static Bitmap? ResimOku(string? yol, int genislik)
+    {
+        if (string.IsNullOrEmpty(yol) || !File.Exists(yol))
+            return null;
+        try
+        {
+            using FileStream akis = File.OpenRead(yol);
+            return Bitmap.DecodeToWidth(akis, genislik);
+        }
+        catch (Exception)
+        {
+            return null; // bozuk ya da desteklenmeyen dosya: ikonla devam et
+        }
+    }
 
     // ---- Aşağıdakiler hesaplanan alanlardır; JSON'a yazılmaz ([JsonIgnore]). ----
 
@@ -44,6 +103,15 @@ public class Urun
 
     [JsonIgnore]
     public string Durum => DurumHesapla(DateTime.Today);
+
+    // Tablodaki dar "Durum" sütunu için kısa yazı.
+    [JsonIgnore]
+    public string DurumKisa => Durum switch
+    {
+        UrunDurumlari.Yaklasiyor => "Yakında bitiyor",
+        UrunDurumlari.SktYok => "Tarih yok",
+        _ => Durum
+    };
 
     [JsonIgnore]
     public string SktMetni => SonKullanmaTarihi?.ToString("dd.MM.yyyy") ?? "Tarih yok";

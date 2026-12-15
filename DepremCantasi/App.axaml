@@ -1,47 +1,61 @@
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              x:Class="DepremCantasi.App"
+             Name="DepremÇantam"
              RequestedThemeVariant="Light">
 
-    <!-- Fluent temasının liste seçim renkleri uygulamanın turuncu tonlarıyla değiştirildi -->
+    <!--
+        Renk dili: "Acil Durum Toplanma Alanı" tabelalarındaki yeşil.
+        Yeşil = güvende ve hazır. Ana renk #0F8A5F (zümrüt), açık tonlar zemin ve seçimlerde.
+        Uyarı (amber) ve hata (kırmızı) yalnızca ürün durumları için kullanılır.
+    -->
     <Application.Resources>
-        <SolidColorBrush x:Key="SystemControlHighlightListAccentLowBrush" Color="#FFEDD5" />
-        <SolidColorBrush x:Key="SystemControlHighlightListAccentMediumBrush" Color="#FED7AA" />
-        <SolidColorBrush x:Key="SystemControlHighlightListAccentHighBrush" Color="#FDBA74" />
+        <!-- Fluent temasının liste seçim renkleri yeşil tonlarıyla değiştirildi -->
+        <SolidColorBrush x:Key="SystemControlHighlightListAccentLowBrush" Color="#E7F5EE" />
+        <SolidColorBrush x:Key="SystemControlHighlightListAccentMediumBrush" Color="#D3EEE0" />
+        <SolidColorBrush x:Key="SystemControlHighlightListAccentHighBrush" Color="#BFE6D2" />
     </Application.Resources>
 
     <Application.Styles>
-        <!-- Fluent temasının vurgu rengini (odak çerçevesi, onay kutusu, takvim) turuncu yapıyoruz -->
+        <!-- Fluent temasının vurgu rengini (odak çerçevesi, onay kutusu, takvim) yeşil yapıyoruz -->
         <FluentTheme>
             <FluentTheme.Palettes>
-                <ColorPaletteResources x:Key="Light" Accent="#C2410C" />
+                <ColorPaletteResources x:Key="Light" Accent="#0F8A5F" />
             </FluentTheme.Palettes>
         </FluentTheme>
 
-        <!-- Kart görünümü: beyaz zemin, yuvarlak köşe, hafif gölge -->
+        <!-- Kart görünümü: yarı saydam beyaz zemin, yuvarlak köşe, hafif gölge -->
         <Style Selector="Border.kart">
-            <Setter Property="Background" Value="White" />
-            <Setter Property="CornerRadius" Value="16" />
+            <Setter Property="Background" Value="#F2FFFFFF" />
+            <Setter Property="CornerRadius" Value="20" />
             <Setter Property="Padding" Value="20" />
-            <Setter Property="BoxShadow" Value="0 1 3 0 #14000000, 0 8 24 0 #0A000000" />
+            <Setter Property="BoxShadow" Value="0 1 2 0 #0F0F172A, 0 10 30 0 #0A0F172A" />
         </Style>
 
         <!-- Form alanlarının üstündeki etiketler -->
         <Style Selector="TextBlock.etiket">
             <Setter Property="FontSize" Value="12" />
             <Setter Property="FontWeight" Value="SemiBold" />
-            <Setter Property="Foreground" Value="#374151" />
+            <Setter Property="Foreground" Value="#334155" />
             <Setter Property="Margin" Value="0,0,0,6" />
+        </Style>
+
+        <!-- Bölüm başlıkları (sol menüde "Kategoriler") -->
+        <Style Selector="TextBlock.bolum">
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+            <Setter Property="Foreground" Value="#94A3B8" />
+            <Setter Property="Margin" Value="8,0,0,6" />
         </Style>
 
         <!-- ===== Butonlar ===== -->
         <Style Selector="Button.dugme">
-            <Setter Property="CornerRadius" Value="10" />
+            <Setter Property="CornerRadius" Value="12" />
             <Setter Property="Padding" Value="14,9" />
             <Setter Property="HorizontalContentAlignment" Value="Center" />
             <Setter Property="FontWeight" Value="SemiBold" />
-            <Setter Property="Background" Value="#F3F4F6" />
-            <Setter Property="Foreground" Value="#1F2937" />
+            <Setter Property="Background" Value="#F1F5F3" />
+            <Setter Property="Foreground" Value="#1E293B" />
         </Style>
         <!-- Üzerine gelince renk yumuşakça değişsin -->
         <Style Selector="Button.dugme /template/ ContentPresenter">
@@ -52,17 +66,27 @@
             </Setter>
         </Style>
         <Style Selector="Button.dugme:pointerover /template/ ContentPresenter">
-            <Setter Property="Background" Value="#E5E7EB" />
-            <Setter Property="Foreground" Value="#111827" />
+            <Setter Property="Background" Value="#E2E8E5" />
+            <Setter Property="Foreground" Value="#0F172A" />
         </Style>
 
         <!-- Ana işlem butonu (Ekle) -->
         <Style Selector="Button.birincil">
-            <Setter Property="Background" Value="#C2410C" />
+            <Setter Property="Background" Value="#0F8A5F" />
             <Setter Property="Foreground" Value="White" />
         </Style>
         <Style Selector="Button.birincil:pointerover /template/ ContentPresenter">
-            <Setter Property="Background" Value="#9A3412" />
+            <Setter Property="Background" Value="#0B6E4B" />
+            <Setter Property="Foreground" Value="White" />
+        </Style>
+
+        <!-- Koyu buton (sol alttaki "JSON dosyasını aç") -->
+        <Style Selector="Button.koyu">
+            <Setter Property="Background" Value="#1E293B" />
+            <Setter Property="Foreground" Value="White" />
+        </Style>
+        <Style Selector="Button.koyu:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#0F172A" />
             <Setter Property="Foreground" Value="White" />
         </Style>
 
@@ -76,70 +100,197 @@
             <Setter Property="Foreground" Value="#991B1B" />
         </Style>
 
-        <!-- Küçük çip butonlar (tarih kısayolları) -->
+        <!-- Küçük çip butonlar (tarih kısayolları, fotoğraf seç) -->
         <Style Selector="Button.cip">
             <Setter Property="Padding" Value="10,4" />
             <Setter Property="FontSize" Value="12" />
             <Setter Property="CornerRadius" Value="999" />
-            <Setter Property="Background" Value="#FFF7ED" />
-            <Setter Property="Foreground" Value="#9A3412" />
-            <Setter Property="BorderBrush" Value="#FED7AA" />
+            <Setter Property="Background" Value="#F2FAF6" />
+            <Setter Property="Foreground" Value="#0B6E4B" />
+            <Setter Property="BorderBrush" Value="#CDE9DA" />
             <Setter Property="BorderThickness" Value="1" />
         </Style>
         <Style Selector="Button.cip:pointerover /template/ ContentPresenter">
-            <Setter Property="Background" Value="#FFEDD5" />
-            <Setter Property="Foreground" Value="#7C2D12" />
-            <Setter Property="BorderBrush" Value="#FDBA74" />
+            <Setter Property="Background" Value="#E7F5EE" />
+            <Setter Property="Foreground" Value="#065F46" />
+            <Setter Property="BorderBrush" Value="#A7DCC0" />
+        </Style>
+
+        <!-- Sayfa numaraları (tablonun altında) -->
+        <Style Selector="Button.sayfa">
+            <Setter Property="MinWidth" Value="34" />
+            <Setter Property="Height" Value="30" />
+            <Setter Property="Padding" Value="8,0" />
+            <Setter Property="CornerRadius" Value="999" />
+            <Setter Property="FontSize" Value="12" />
+            <Setter Property="Background" Value="#EEF2F0" />
+            <Setter Property="Foreground" Value="#475569" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+        </Style>
+        <Style Selector="Button.sayfa:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#E2E8E5" />
+        </Style>
+        <Style Selector="Button.sayfa.secili">
+            <Setter Property="Background" Value="#0F8A5F" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+        </Style>
+        <Style Selector="Button.sayfa.secili:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#0B6E4B" />
+            <Setter Property="Foreground" Value="White" />
         </Style>
 
         <!-- Pasif butonlar soluk görünsün (seçim yokken Güncelle/Sil) -->
-        <Style Selector="Button.dugme:disabled">
+        <Style Selector="Button:disabled">
             <Setter Property="Opacity" Value="0.45" />
         </Style>
 
-        <Style Selector="TextBox, ComboBox, CalendarDatePicker">
-            <Setter Property="CornerRadius" Value="10" />
+        <Style Selector="TextBox, ComboBox, CalendarDatePicker, AutoCompleteBox">
+            <Setter Property="CornerRadius" Value="12" />
         </Style>
 
-        <!-- ===== Ürün listesi satırları ===== -->
-        <Style Selector="ListBoxItem">
-            <Setter Property="CornerRadius" Value="12" />
-            <Setter Property="Margin" Value="0,3" />
-            <Setter Property="Padding" Value="10,8" />
+        <!-- Üst çubuktaki yuvarlak arama kutusu -->
+        <Style Selector="TextBox.arama">
+            <Setter Property="CornerRadius" Value="999" />
+            <Setter Property="Background" Value="#F4F7F5" />
+            <Setter Property="BorderThickness" Value="0" />
+            <Setter Property="Padding" Value="38,9,14,9" />
+            <Setter Property="MinHeight" Value="40" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
         </Style>
-        <Style Selector="ListBoxItem /template/ ContentPresenter#PART_ContentPresenter">
+
+        <!-- ===== Sol menü (kategoriler) ===== -->
+        <Style Selector="ListBox.menu ListBoxItem">
+            <Setter Property="CornerRadius" Value="14" />
+            <Setter Property="Margin" Value="0,2" />
+            <Setter Property="Padding" Value="12,9" />
+            <Setter Property="Cursor" Value="Hand" />
+            <!-- Tıklarken hafifçe içe basılma hissi -->
+            <Setter Property="RenderTransform" Value="scale(1)" />
+            <Setter Property="Transitions">
+                <Transitions>
+                    <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.12" />
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="ListBox.menu ListBoxItem:pressed">
+            <Setter Property="RenderTransform" Value="scale(0.96)" />
+        </Style>
+        <Style Selector="ListBox.menu ListBoxItem /template/ ContentPresenter#PART_ContentPresenter">
             <Setter Property="Transitions">
                 <Transitions>
                     <BrushTransition Property="Background" Duration="0:0:0.15" />
                 </Transitions>
             </Setter>
         </Style>
-        <Style Selector="ListBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
-            <Setter Property="Background" Value="#F9FAFB" />
+        <Style Selector="ListBox.menu ListBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#EEF4F1" />
         </Style>
-        <!-- Seçili satır mavi değil, uygulamanın turuncu tonunda -->
-        <Style Selector="ListBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter">
-            <Setter Property="Background" Value="#FFEDD5" />
+        <Style Selector="ListBox.menu ListBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#0F8A5F" />
         </Style>
-        <Style Selector="ListBoxItem:selected:pointerover /template/ ContentPresenter#PART_ContentPresenter">
-            <Setter Property="Background" Value="#FED7AA" />
+        <Style Selector="ListBox.menu ListBoxItem:selected:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#0B6E4B" />
+        </Style>
+        <Style Selector="ListBox.menu PathIcon">
+            <Setter Property="Foreground" Value="#64748B" />
+        </Style>
+        <Style Selector="ListBox.menu TextBlock.menu-yazi">
+            <Setter Property="Foreground" Value="#334155" />
+        </Style>
+        <Style Selector="ListBox.menu Border.rozet">
+            <Setter Property="Background" Value="#EEF2F0" />
+        </Style>
+        <Style Selector="ListBox.menu TextBlock.rozet-yazi">
+            <Setter Property="Foreground" Value="#64748B" />
+        </Style>
+        <Style Selector="ListBox.menu ListBoxItem:selected PathIcon">
+            <Setter Property="Foreground" Value="White" />
+        </Style>
+        <Style Selector="ListBox.menu ListBoxItem:selected TextBlock.menu-yazi">
+            <Setter Property="Foreground" Value="White" />
+        </Style>
+        <Style Selector="ListBox.menu ListBoxItem:selected Border.rozet">
+            <Setter Property="Background" Value="#33FFFFFF" />
+        </Style>
+        <Style Selector="ListBox.menu ListBoxItem:selected TextBlock.rozet-yazi">
+            <Setter Property="Foreground" Value="White" />
         </Style>
 
-        <!-- ===== Tıklanabilir özet kartları ===== -->
-        <Style Selector="Border.ozet">
-            <Setter Property="CornerRadius" Value="14" />
-            <Setter Property="Padding" Value="16,10" />
-            <Setter Property="MinWidth" Value="112" />
+        <!-- ===== Durum sekmeleri (tablonun üstü): seçili sekmenin altı çizili ===== -->
+        <Style Selector="ListBox.sekme ListBoxItem">
+            <Setter Property="Padding" Value="2,6" />
+            <Setter Property="Margin" Value="0,0,22,0" />
             <Setter Property="Cursor" Value="Hand" />
-            <Setter Property="RenderTransform" Value="translateY(0px)" />
+        </Style>
+        <Style Selector="ListBox.sekme ListBoxItem /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="Transparent" />
+        </Style>
+        <Style Selector="ListBox.sekme TextBlock">
+            <Setter Property="Foreground" Value="#64748B" />
+        </Style>
+        <Style Selector="ListBox.sekme ListBoxItem:pointerover TextBlock">
+            <Setter Property="Foreground" Value="#0F172A" />
+        </Style>
+        <Style Selector="ListBox.sekme ListBoxItem:selected TextBlock">
+            <Setter Property="Foreground" Value="#0F172A" />
+            <Setter Property="FontWeight" Value="SemiBold" />
+        </Style>
+        <!-- Alt çizgi: seçilince ortadan iki yana doğru uzar -->
+        <Style Selector="ListBox.sekme Border.alt-cizgi">
+            <Setter Property="Background" Value="#0F8A5F" />
+            <Setter Property="RenderTransform" Value="scaleX(0)" />
+            <Setter Property="Transitions">
+                <Transitions>
+                    <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.22" Easing="CubicEaseOut" />
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="ListBox.sekme ListBoxItem:selected Border.alt-cizgi">
+            <Setter Property="RenderTransform" Value="scaleX(1)" />
+        </Style>
+
+        <!-- ===== Ürün tablosu satırları ===== -->
+        <Style Selector="ListBox.tablo ListBoxItem">
+            <Setter Property="Padding" Value="14,0" />
+            <Setter Property="MinHeight" Value="0" />
+            <Setter Property="CornerRadius" Value="12" />
+            <Setter Property="Cursor" Value="Hand" />
+        </Style>
+        <Style Selector="ListBox.tablo ListBoxItem /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Transitions">
+                <Transitions>
+                    <BrushTransition Property="Background" Duration="0:0:0.15" />
+                </Transitions>
+            </Setter>
+        </Style>
+        <Style Selector="ListBox.tablo ListBoxItem:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#F5F9F7" />
+        </Style>
+        <Style Selector="ListBox.tablo ListBoxItem:selected /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#E7F5EE" />
+        </Style>
+        <Style Selector="ListBox.tablo ListBoxItem:selected:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="#D9F0E4" />
+        </Style>
+
+        <!-- ===== Tıklanabilir istatistik kartları ===== -->
+        <Style Selector="Border.istatistik">
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="RenderTransform" Value="translateY(0px) scale(1)" />
             <Setter Property="Transitions">
                 <Transitions>
                     <TransformOperationsTransition Property="RenderTransform" Duration="0:0:0.15" />
                 </Transitions>
             </Setter>
         </Style>
-        <Style Selector="Border.ozet:pointerover">
-            <Setter Property="RenderTransform" Value="translateY(-3px)" />
+        <Style Selector="Border.istatistik:pointerover">
+            <Setter Property="RenderTransform" Value="translateY(-3px) scale(1)" />
+        </Style>
+        <!-- Basılıyken hafifçe içe göçer ("basili" sınıfını kod ekler/kaldırır) -->
+        <Style Selector="Border.istatistik.basili">
+            <Setter Property="RenderTransform" Value="translateY(-1px) scale(0.97)" />
         </Style>
 
         <!-- ===== Kaybolan bildirim (toast) ===== -->

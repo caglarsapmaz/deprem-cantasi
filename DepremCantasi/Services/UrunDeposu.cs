@@ -43,6 +43,7 @@ public class UrunDeposu
 
     public void Ekle(Urun urun)
     {
+        FotografYolunuAyarla(urun);
         urunler.Add(urun);
         try
         {
@@ -64,6 +65,7 @@ public class UrunDeposu
             throw new InvalidOperationException("Güncellenecek ürün bulunamadı.");
 
         Urun eskiHali = urunler[sira];
+        FotografYolunuAyarla(guncelUrun);
         urunler[sira] = guncelUrun;
         try
         {
@@ -97,7 +99,69 @@ public class UrunDeposu
             urunler.Insert(sira, silinen);
             throw;
         }
+
+        // Kayıt silindi; artık kimsenin kullanmadığı fotoğraf dosyasını da sil.
+        FotografDosyasiniSil(silinen.Fotograf);
         return true;
+    }
+
+    // ------------------------------------------------------------------ Fotoğraflar
+
+    /// <summary>Ürün fotoğrafları JSON dosyasının yanındaki "fotograflar" klasöründe durur.</summary>
+    public string FotografKlasoru =>
+        Path.Combine(Path.GetDirectoryName(DosyaYolu) ?? "", "fotograflar");
+
+    /// <summary>
+    /// Ürünün fotoğrafını diske yazar (dosya adı ürünün Id'si olur, ör. 3f2a….jpg) ve ürüne bağlar.
+    /// veri null ise ürünün fotoğrafı kaldırılır. JSON'u yazmaz; ardından Ekle ya da Guncelle çağrılır.
+    /// </summary>
+    public void FotografiYaz(Urun urun, byte[]? veri, string? uzanti, string? kaynak)
+    {
+        string? eskiDosya = urun.Fotograf;
+
+        if (veri == null || veri.Length == 0)
+        {
+            urun.Fotograf = null;
+            urun.FotografKaynagi = null;
+        }
+        else
+        {
+            Directory.CreateDirectory(FotografKlasoru);
+            string dosyaAdi = urun.Id.ToString("N") + (string.IsNullOrEmpty(uzanti) ? ".jpg" : uzanti);
+            File.WriteAllBytes(Path.Combine(FotografKlasoru, dosyaAdi), veri);
+            urun.Fotograf = dosyaAdi;
+            urun.FotografKaynagi = kaynak;
+        }
+
+        // Uzantı değiştiyse (ör. .png → .jpg) ya da fotoğraf kaldırıldıysa eski dosya kalmasın.
+        if (eskiDosya != null && eskiDosya != urun.Fotograf)
+            FotografDosyasiniSil(eskiDosya);
+
+        FotografYolunuAyarla(urun);
+        urun.ResmiYenile();
+    }
+
+    private void FotografYolunuAyarla(Urun urun)
+    {
+        // Path.GetFileName: JSON elle değiştirilip "../../" gibi bir yol yazılsa bile
+        // klasörün dışına çıkılmasın.
+        urun.FotografTamYolu = string.IsNullOrEmpty(urun.Fotograf)
+            ? null
+            : Path.Combine(FotografKlasoru, Path.GetFileName(urun.Fotograf));
+    }
+
+    private void FotografDosyasiniSil(string? dosyaAdi)
+    {
+        if (string.IsNullOrEmpty(dosyaAdi))
+            return;
+        try
+        {
+            File.Delete(Path.Combine(FotografKlasoru, Path.GetFileName(dosyaAdi)));
+        }
+        catch (IOException)
+        {
+            // Fotoğraf silinemese de kayıt silinmiştir; sadece fazladan bir dosya kalır.
+        }
     }
 
     // ------------------------------------------------------------------ JSON
@@ -116,6 +180,8 @@ public class UrunDeposu
             List<Urun>? okunan = JsonSerializer.Deserialize<List<Urun>>(json, JsonAyarlari);
             if (okunan != null)
                 urunler.AddRange(okunan);
+            foreach (Urun urun in urunler)
+                FotografYolunuAyarla(urun);
         }
         catch (JsonException)
         {

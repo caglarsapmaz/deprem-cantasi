@@ -5,6 +5,9 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Marka: DepremÇantam. Windows'ta .exe simgesi logo.ico olur. -->
+    <Product>DepremÇantam</Product>
+    <ApplicationIcon>Assets\logo.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
@@ -12,5 +15,15 @@
     <PackageReference Include="Avalonia.Desktop" Version="12.1.3" />
     <PackageReference Include="Avalonia.Themes.Fluent" Version="12.1.3" />
     <PackageReference Include="Avalonia.Fonts.Inter" Version="12.1.3" />
+  </ItemGroup>
+
+  <!-- Logo, pencere simgesi ve menüdeki marka için programın içine gömülür. -->
+  <ItemGroup>
+    <AvaloniaResource Include="Assets\logo.png" />
+  </ItemGroup>
+
+  <!-- Ürün kütüphanesi (kutuphane.json + fotoğraflar) programın yanına kopyalanır. -->
+  <ItemGroup>
+    <None Update="Kutuphane\**\*" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>

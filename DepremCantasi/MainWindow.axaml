@@ -1,250 +1,427 @@
 <Window xmlns="https://github.com/avaloniaui"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:m="using:DepremCantasi.Models"
+        xmlns:k="using:DepremCantasi.Controls"
         x:Class="DepremCantasi.MainWindow"
-        Title="Deprem Çantası Takibi"
-        Width="1200" Height="820"
-        MinWidth="1060" MinHeight="660"
-        WindowStartupLocation="CenterScreen"
-        Background="#F3F4F6">
+        Title="DepremÇantam"
+        Icon="/Assets/logo.png"
+        Width="1380" Height="880"
+        MinWidth="1220" MinHeight="760"
+        WindowStartupLocation="CenterScreen">
+
+    <!-- Arka plan: yeşilden gri-maviye çok hafif geçiş -->
+    <Window.Background>
+        <LinearGradientBrush StartPoint="0%,0%" EndPoint="100%,100%">
+            <GradientStop Offset="0" Color="#E6F2EC" />
+            <GradientStop Offset="0.55" Color="#EDF1F3" />
+            <GradientStop Offset="1" Color="#F3F1EA" />
+        </LinearGradientBrush>
+    </Window.Background>
 
     <!-- Panel: ana düzen + üstüne binen bildirim (toast) -->
     <Panel>
-        <Grid RowDefinitions="Auto,*,Auto" Margin="24,18,24,12" RowSpacing="16">
+        <Grid ColumnDefinitions="226,*" ColumnSpacing="16" Margin="16">
 
-            <!-- ===================== ÜST: Başlık, hazırlık skoru, özet kartları ===================== -->
-            <Grid Grid.Row="0" ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
-                <Border Grid.Column="0" Width="52" Height="52" CornerRadius="14" Background="#C2410C"
-                        BoxShadow="0 6 16 0 #40C2410C" VerticalAlignment="Center">
-                    <PathIcon Data="{x:Static m:KategoriStili.CantaIkonu}" Foreground="White" Width="26" Height="26" />
+            <!-- ===================== SOL MENÜ: logo, kategoriler, kayıt dosyası ===================== -->
+            <Border Grid.Column="0" Classes="kart" Padding="16,20">
+                <Grid RowDefinitions="Auto,Auto,*,Auto" RowSpacing="18">
+                    <!-- Marka: logo + "Deprem" koyu, "Çantam" yeşil -->
+                    <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="10" Margin="6,0,0,0">
+                        <Border Width="42" Height="42" CornerRadius="11" BoxShadow="0 6 14 0 #400F8A5F">
+                            <Image Source="/Assets/logo.png" RenderOptions.BitmapInterpolationMode="HighQuality" />
+                        </Border>
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock FontSize="17" FontWeight="Bold">
+                                <Run Text="Deprem" Foreground="#0F172A" /><Run Text="Çantam" Foreground="#0F8A5F" />
+                            </TextBlock>
+                            <TextBlock Text="Hazırlık takibi" FontSize="11" Foreground="#64748B" />
+                        </StackPanel>
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="1" Classes="bolum" Text="Kategoriler" Margin="8,4,0,-10" />
+
+                    <!-- Kategori menüsü: tıklayınca tablo o kategoriye göre süzülür -->
+                    <ListBox x:Name="KategoriMenusu" Grid.Row="2" Classes="menu" Background="Transparent"
+                             SelectionMode="Single" SelectionChanged="KategoriMenusu_SelectionChanged">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate x:DataType="m:MenuOgesi">
+                                <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="11">
+                                    <PathIcon Data="{Binding Ikon}" Width="16" Height="16" />
+                                    <TextBlock Grid.Column="1" Classes="menu-yazi" Text="{Binding Baslik}" FontSize="13"
+                                               FontWeight="Medium" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                                    <Border Grid.Column="2" Classes="rozet" CornerRadius="999" Padding="7,1" MinWidth="24">
+                                        <TextBlock Classes="rozet-yazi" Text="{Binding Sayi}" FontSize="11" FontWeight="SemiBold"
+                                                   HorizontalAlignment="Center" />
+                                    </Border>
+                                </Grid>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+
+                    <!-- Kayıt dosyası kartı -->
+                    <Border Grid.Row="3" Background="#EEF6F2" CornerRadius="16" Padding="14">
+                        <StackPanel Spacing="8">
+                            <StackPanel Orientation="Horizontal" Spacing="8">
+                                <PathIcon Data="{x:Static m:Ikonlar.Dosya}" Foreground="#0F8A5F" Width="16" Height="16" />
+                                <TextBlock Text="Kayıt dosyası" FontSize="13" FontWeight="Bold" Foreground="#0F172A" />
+                            </StackPanel>
+                            <TextBlock x:Name="DosyaYoluMetni" FontSize="11" Foreground="#64748B" TextWrapping="Wrap"
+                                       MaxLines="3" TextTrimming="CharacterEllipsis" />
+                            <Button x:Name="DosyayiAcButonu" Classes="dugme koyu" Content="JSON dosyasını aç"
+                                    HorizontalAlignment="Stretch" Click="DosyayiAcButonu_Click" />
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Border>
+
+            <!-- ===================== SAĞ TARAF ===================== -->
+            <Grid Grid.Column="1" RowDefinitions="Auto,Auto,*" RowSpacing="16">
+
+                <!-- Üst çubuk: selamlama, arama, bugünün tarihi -->
+                <Border Grid.Row="0" Classes="kart" Padding="22,14">
+                    <Grid ColumnDefinitions="*,320,Auto" ColumnSpacing="12">
+                        <StackPanel VerticalAlignment="Center" Spacing="2">
+                            <TextBlock Text="Hoş geldin" FontSize="21" FontWeight="Bold" Foreground="#0F172A" />
+                            <TextBlock Text="Çantandaki ürünleri ve son kullanma tarihlerini takip et."
+                                       FontSize="12.5" Foreground="#64748B" />
+                        </StackPanel>
+                        <Panel Grid.Column="1" VerticalAlignment="Center">
+                            <TextBox x:Name="AramaKutusu" Classes="arama" PlaceholderText="Ürün adına göre ara…"
+                                     TextChanged="AramaKutusu_TextChanged" />
+                            <PathIcon Data="{x:Static m:Ikonlar.Arama}" Foreground="#94A3B8" Width="15" Height="15"
+                                      HorizontalAlignment="Left" Margin="15,0,0,0" IsHitTestVisible="False" />
+                        </Panel>
+                        <Border Grid.Column="2" Background="#F4F7F5" CornerRadius="999" Padding="14,0" Height="40">
+                            <StackPanel Orientation="Horizontal" Spacing="8" VerticalAlignment="Center">
+                                <PathIcon Data="{x:Static m:Ikonlar.Takvim}" Foreground="#0F8A5F" Width="15" Height="15" />
+                                <TextBlock x:Name="TarihMetni" FontSize="12.5" FontWeight="SemiBold" Foreground="#334155"
+                                           VerticalAlignment="Center" />
+                            </StackPanel>
+                        </Border>
+                    </Grid>
                 </Border>
 
-                <StackPanel Grid.Column="1" Spacing="2" VerticalAlignment="Center">
-                    <TextBlock Text="Deprem Çantası" FontSize="26" FontWeight="Bold" Foreground="#111827" />
-                    <TextBlock Text="Çantandaki ürünleri ve son kullanma tarihlerini takip et."
-                               FontSize="13" Foreground="#6B7280" />
-                </StackPanel>
+                <!-- İstatistik kartları + hazırlık göstergesi. Kartlara tıklayınca tablo süzülür. -->
+                <Grid Grid.Row="1" ColumnDefinitions="*,*,*,*,1.5*" ColumnSpacing="14">
+                    <Border Grid.Column="0" Classes="kart istatistik" Padding="18,16" Tapped="ToplamKarti_Tapped"
+                            ToolTip.Tip="Tüm ürünleri göster">
+                        <StackPanel Spacing="10">
+                            <StackPanel Orientation="Horizontal" Spacing="10">
+                                <Border Width="32" Height="32" CornerRadius="10" Background="#E7F5EE">
+                                    <PathIcon Data="{x:Static m:KategoriStili.CantaIkonu}" Foreground="#0F8A5F" Width="15" Height="15" />
+                                </Border>
+                                <TextBlock Text="Toplam ürün" FontSize="13" FontWeight="SemiBold" Foreground="#334155" VerticalAlignment="Center" />
+                            </StackPanel>
+                            <TextBlock x:Name="ToplamSayi" Text="0" FontSize="30" FontWeight="Bold" Foreground="#0F172A" />
+                            <TextBlock Text="çantada kayıtlı" FontSize="11.5" Foreground="#64748B" />
+                        </StackPanel>
+                    </Border>
 
-                <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+                    <Border Grid.Column="1" Classes="kart istatistik" Padding="18,16" Tapped="GecmisKarti_Tapped"
+                            ToolTip.Tip="Süresi geçen ürünleri göster">
+                        <StackPanel Spacing="10">
+                            <StackPanel Orientation="Horizontal" Spacing="10">
+                                <Border Width="32" Height="32" CornerRadius="10" Background="#FEE2E2">
+                                    <PathIcon Data="{x:Static m:Ikonlar.Uyari}" Foreground="#DC2626" Width="15" Height="15" />
+                                </Border>
+                                <TextBlock Text="Süresi geçti" FontSize="13" FontWeight="SemiBold" Foreground="#334155" VerticalAlignment="Center" />
+                            </StackPanel>
+                            <TextBlock x:Name="GecmisSayi" Text="0" FontSize="30" FontWeight="Bold" Foreground="#0F172A" />
+                            <TextBlock Text="hemen değiştir" FontSize="11.5" Foreground="#DC2626" />
+                        </StackPanel>
+                    </Border>
 
-                    <!-- Hazırlık skoru halkası -->
-                    <Border Background="White" CornerRadius="14" Padding="12,8,18,8" BoxShadow="0 1 3 0 #14000000"
+                    <Border Grid.Column="2" Classes="kart istatistik" Padding="18,16" Tapped="YaklasanKarti_Tapped"
+                            ToolTip.Tip="30 gün içinde bitecek ürünleri göster">
+                        <StackPanel Spacing="10">
+                            <StackPanel Orientation="Horizontal" Spacing="10">
+                                <Border Width="32" Height="32" CornerRadius="10" Background="#FEF3C7">
+                                    <PathIcon Data="{x:Static m:Ikonlar.Saat}" Foreground="#D97706" Width="15" Height="15" />
+                                </Border>
+                                <TextBlock Text="Yakında bitiyor" FontSize="13" FontWeight="SemiBold" Foreground="#334155" VerticalAlignment="Center" />
+                            </StackPanel>
+                            <TextBlock x:Name="YaklasanSayi" Text="0" FontSize="30" FontWeight="Bold" Foreground="#0F172A" />
+                            <TextBlock Text="30 gün içinde" FontSize="11.5" Foreground="#B45309" />
+                        </StackPanel>
+                    </Border>
+
+                    <Border Grid.Column="3" Classes="kart istatistik" Padding="18,16" Tapped="IyiKarti_Tapped"
+                            ToolTip.Tip="Durumu iyi olan ürünleri göster">
+                        <StackPanel Spacing="10">
+                            <StackPanel Orientation="Horizontal" Spacing="10">
+                                <Border Width="32" Height="32" CornerRadius="10" Background="#E7F5EE">
+                                    <PathIcon Data="{x:Static m:Ikonlar.Onay}" Foreground="#0F8A5F" Width="15" Height="15" />
+                                </Border>
+                                <TextBlock Text="Durumu iyi" FontSize="13" FontWeight="SemiBold" Foreground="#334155" VerticalAlignment="Center" />
+                            </StackPanel>
+                            <TextBlock x:Name="IyiSayi" Text="0" FontSize="30" FontWeight="Bold" Foreground="#0F172A" />
+                            <TextBlock Text="30 günden fazla var" FontSize="11.5" Foreground="#0F8A5F" />
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Hazırlık göstergesi -->
+                    <Border Grid.Column="4" Classes="kart" Padding="18,14"
                             ToolTip.Tip="AFAD'ın önerdiği 6 temel ihtiyacın kaçı için çantada süresi geçmemiş ürün var?">
-                        <StackPanel Orientation="Horizontal" Spacing="12">
-                            <Panel Width="56" Height="56">
-                                <Ellipse Stroke="#F3F4F6" StrokeThickness="6" />
-                                <Arc x:Name="SkorHalkasi" Stroke="#C2410C" StrokeThickness="6"
-                                     StrokeLineCap="Round" StartAngle="-90" SweepAngle="0" />
-                                <TextBlock x:Name="SkorYuzde" Text="%0" FontSize="14" FontWeight="Bold" Foreground="#111827"
-                                           HorizontalAlignment="Center" VerticalAlignment="Center" />
-                            </Panel>
-                            <StackPanel VerticalAlignment="Center" Spacing="1">
-                                <TextBlock Text="Çanta hazırlığı" FontSize="11" Foreground="#6B7280" />
-                                <TextBlock x:Name="SkorBaslik" Text="Hazırlığa başla" FontSize="14" FontWeight="Bold" Foreground="#111827" />
-                                <TextBlock x:Name="SkorAciklama" Text="6 temel ihtiyacın 0'ı hazır" FontSize="11" Foreground="#6B7280" />
+                        <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                            <StackPanel Spacing="4" VerticalAlignment="Center">
+                                <TextBlock Text="Çanta hazırlığı" FontSize="13" FontWeight="SemiBold" Foreground="#334155" TextTrimming="CharacterEllipsis" />
+                                <TextBlock x:Name="SkorYuzde" Text="%0" FontSize="30" FontWeight="Bold" Foreground="#0F172A" />
+                                <TextBlock x:Name="SkorBaslik" Text="Hazırlığa başla" FontSize="12" FontWeight="SemiBold" Foreground="#0F8A5F" />
+                                <TextBlock x:Name="SkorAciklama" Text="0/6 temel ihtiyaç" FontSize="11.5" Foreground="#64748B" TextTrimming="CharacterEllipsis" />
                             </StackPanel>
-                        </StackPanel>
+                            <k:HazirlikGostergesi x:Name="SkorGostergesi" Grid.Column="1" Width="116" Height="68"
+                                                  VerticalAlignment="Center" BosRenk="#DCEFE5" DoluRenk="#0F8A5F" />
+                        </Grid>
                     </Border>
+                </Grid>
 
-                    <!-- Özet kartları: tıklayınca listeyi o duruma göre filtreler -->
-                    <Border Classes="ozet" Background="White" BoxShadow="0 1 3 0 #14000000"
-                            Tapped="ToplamKarti_Tapped" ToolTip.Tip="Tüm ürünleri göster">
-                        <StackPanel>
-                            <TextBlock x:Name="ToplamSayi" Text="0" FontSize="22" FontWeight="Bold" Foreground="#111827" />
-                            <TextBlock Text="ürün" FontSize="11" Foreground="#6B7280" />
-                        </StackPanel>
-                    </Border>
-                    <Border Classes="ozet" Background="#FEE2E2"
-                            Tapped="GecmisKarti_Tapped" ToolTip.Tip="Süresi geçen ürünleri göster">
-                        <StackPanel>
-                            <TextBlock x:Name="GecmisSayi" Text="0" FontSize="22" FontWeight="Bold" Foreground="#B91C1C" />
-                            <TextBlock Text="süresi geçti" FontSize="11" Foreground="#B91C1C" />
-                        </StackPanel>
-                    </Border>
-                    <Border Classes="ozet" Background="#FEF3C7"
-                            Tapped="YaklasanKarti_Tapped" ToolTip.Tip="30 gün içinde bitecek ürünleri göster">
-                        <StackPanel>
-                            <TextBlock x:Name="YaklasanSayi" Text="0" FontSize="22" FontWeight="Bold" Foreground="#B45309" />
-                            <TextBlock Text="30 günde bitiyor" FontSize="11" Foreground="#B45309" />
-                        </StackPanel>
-                    </Border>
-                </StackPanel>
-            </Grid>
+                <!-- Tablo ve form -->
+                <Grid Grid.Row="2" ColumnDefinitions="*,350" ColumnSpacing="16">
 
-            <!-- ===================== ORTA: Form ve liste ===================== -->
-            <Grid Grid.Row="1" ColumnDefinitions="370,*" ColumnSpacing="18">
+                    <!-- ===== Ürün tablosu ===== -->
+                    <Border Grid.Column="0" Classes="kart" Padding="20,14,20,16">
+                        <Grid RowDefinitions="Auto,Auto,Auto,*,Auto" RowSpacing="10">
 
-                <!-- SOL: Ürün formu. Alanlar kayabilir, butonlar kartın altında sabit kalır. -->
-                <Border Grid.Column="0" Classes="kart">
-                    <Grid RowDefinitions="*,Auto" RowSpacing="14">
-                        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
-                            <StackPanel Spacing="12" Margin="0,0,14,0">
-                                <StackPanel Spacing="2">
-                                    <TextBlock x:Name="FormBasligi" Text="Yeni ürün ekle" FontSize="17" FontWeight="Bold" Foreground="#111827" />
-                                    <TextBlock x:Name="FormAltBasligi" Text="Zorunlu alanlar * ile işaretli."
-                                               FontSize="12" Foreground="#6B7280" TextWrapping="Wrap" />
-                                </StackPanel>
-
-                                <StackPanel>
-                                    <TextBlock Classes="etiket" Text="Ürün adı *" />
-                                    <TextBox x:Name="AdKutusu" PlaceholderText="Örn. Su 1,5 L" MaxLength="60" />
-                                </StackPanel>
-
-                                <StackPanel>
-                                    <TextBlock Classes="etiket" Text="Kategori *" />
-                                    <ComboBox x:Name="KategoriKutusu" PlaceholderText="Kategori seçin" HorizontalAlignment="Stretch" />
-                                </StackPanel>
-
-                                <StackPanel>
-                                    <TextBlock Classes="etiket" Text="Miktar (adet) *" />
-                                    <TextBox x:Name="MiktarKutusu" PlaceholderText="Yalnızca rakam, örn. 6" MaxLength="5" />
-                                </StackPanel>
-
-                                <StackPanel Spacing="8">
-                                    <TextBlock Classes="etiket" Text="Son kullanma tarihi *" Margin="0" />
-                                    <CalendarDatePicker x:Name="SktSecici"
-                                                        HorizontalAlignment="Stretch"
-                                                        SelectedDateFormat="Custom"
-                                                        CustomDateFormatString="dd.MM.yyyy"
-                                                        PlaceholderText="gg.aa.yyyy" />
-                                    <!-- Tarih kısayolları: bugünden itibaren 6 ay / 1 yıl / 2 yıl -->
-                                    <StackPanel Orientation="Horizontal" Spacing="6">
-                                        <TextBlock Text="Hızlı seç:" FontSize="12" Foreground="#6B7280" VerticalAlignment="Center" />
-                                        <Button Classes="dugme cip" Content="+6 ay" Tag="6" Click="TarihKisayolu_Click" />
-                                        <Button Classes="dugme cip" Content="+1 yıl" Tag="12" Click="TarihKisayolu_Click" />
-                                        <Button Classes="dugme cip" Content="+2 yıl" Tag="24" Click="TarihKisayolu_Click" />
-                                    </StackPanel>
-                                    <CheckBox x:Name="SktYokKutusu" Content="Son kullanma tarihi yok (el feneri, düdük…)"
-                                              IsCheckedChanged="SktYokKutusu_IsCheckedChanged" />
-                                </StackPanel>
-
-                                <StackPanel>
-                                    <TextBlock Classes="etiket" Text="Not" />
-                                    <TextBox x:Name="NotKutusu" PlaceholderText="İsteğe bağlı (ör. çantanın ön cebinde)"
-                                             AcceptsReturn="True" TextWrapping="Wrap" Height="56" MaxLength="200" />
-                                </StackPanel>
-                            </StackPanel>
-                        </ScrollViewer>
-
-                        <StackPanel Grid.Row="1" Spacing="10">
-                            <!-- Doğrulama hataları burada listelenir -->
-                            <Border x:Name="HataPaneli" IsVisible="False" Background="#FEF2F2"
-                                    BorderBrush="#FCA5A5" BorderThickness="1" CornerRadius="10" Padding="12,10">
-                                <TextBlock x:Name="HataMetni" Foreground="#B91C1C" FontSize="12.5" TextWrapping="Wrap" />
-                            </Border>
-
-                            <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="8" RowSpacing="8">
-                                <Button x:Name="EkleButonu" Grid.Row="0" Grid.Column="0" Classes="dugme birincil"
-                                        Content="Ekle" HorizontalAlignment="Stretch" Click="EkleButonu_Click" />
-                                <Button x:Name="GuncelleButonu" Grid.Row="0" Grid.Column="1" Classes="dugme"
-                                        Content="Güncelle" HorizontalAlignment="Stretch" Click="GuncelleButonu_Click" />
-                                <Button x:Name="SilButonu" Grid.Row="1" Grid.Column="0" Classes="dugme tehlike"
-                                        Content="Sil" HorizontalAlignment="Stretch" Click="SilButonu_Click" />
-                                <Button x:Name="TemizleButonu" Grid.Row="1" Grid.Column="1" Classes="dugme"
-                                        Content="Formu temizle" HorizontalAlignment="Stretch" Click="TemizleButonu_Click" />
+                            <!-- Durum sekmeleri + filtre temizle -->
+                            <Grid Grid.Row="0" ColumnDefinitions="*,Auto">
+                                <ListBox x:Name="DurumSekmeleri" Classes="sekme" Background="Transparent"
+                                         SelectionMode="Single" SelectionChanged="DurumSekmeleri_SelectionChanged">
+                                    <ListBox.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <StackPanel Orientation="Horizontal" />
+                                        </ItemsPanelTemplate>
+                                    </ListBox.ItemsPanel>
+                                    <ListBox.ItemTemplate>
+                                        <DataTemplate x:DataType="x:String">
+                                            <StackPanel Spacing="6">
+                                                <TextBlock Text="{Binding}" FontSize="13.5" />
+                                                <Border Classes="alt-cizgi" Height="2" CornerRadius="1" />
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </ListBox.ItemTemplate>
+                                </ListBox>
+                                <Button x:Name="FiltreTemizleButonu" Grid.Column="1" Classes="dugme cip" Content="Filtreleri temizle"
+                                        VerticalAlignment="Center" Click="FiltreTemizleButonu_Click" />
                             </Grid>
 
-                            <TextBlock x:Name="DetayMetni" FontSize="12" Foreground="#6B7280" TextWrapping="Wrap" />
-                        </StackPanel>
-                    </Grid>
-                </Border>
+                            <!-- Eksik ya da süresi geçmiş temel ihtiyaç uyarısı -->
+                            <Border x:Name="EksikPaneli" Grid.Row="1" IsVisible="False" Background="#FFFBEB"
+                                    BorderBrush="#FDE68A" BorderThickness="1" CornerRadius="12" Padding="12,8">
+                                <StackPanel Orientation="Horizontal" Spacing="8">
+                                    <PathIcon Data="{x:Static m:Ikonlar.Uyari}" Foreground="#D97706" Width="14" Height="14" />
+                                    <TextBlock x:Name="EksikMetni" Foreground="#92400E" FontSize="12.5" TextWrapping="Wrap"
+                                               VerticalAlignment="Center" />
+                                </StackPanel>
+                            </Border>
 
-                <!-- SAĞ: Arama, filtre ve liste -->
-                <Border Grid.Column="1" Classes="kart">
-                    <Grid RowDefinitions="Auto,Auto,Auto,*" RowSpacing="12">
+                            <!-- Tablo başlığı: satırlarla aynı sütun genişlikleri -->
+                            <Border Grid.Row="2" Background="#EEF3F0" CornerRadius="999" Padding="14,9">
+                                <Grid ColumnDefinitions="2.5*,1.4*,0.8*,1.1*,1.1*,1.5*" ColumnSpacing="10">
+                                    <Grid.Styles>
+                                        <Style Selector="TextBlock">
+                                            <Setter Property="FontSize" Value="12" />
+                                            <Setter Property="FontWeight" Value="SemiBold" />
+                                            <Setter Property="Foreground" Value="#475569" />
+                                        </Style>
+                                    </Grid.Styles>
+                                    <TextBlock Grid.Column="0" Text="Ürün" />
+                                    <TextBlock Grid.Column="1" Text="Kategori" />
+                                    <TextBlock Grid.Column="2" Text="Miktar" />
+                                    <TextBlock Grid.Column="3" Text="Son tarih" />
+                                    <TextBlock Grid.Column="4" Text="Kalan" />
+                                    <TextBlock Grid.Column="5" Text="Durum" />
+                                </Grid>
+                            </Border>
 
-                        <Grid Grid.Row="0" ColumnDefinitions="*,190,200,Auto" ColumnSpacing="8">
-                            <TextBox x:Name="AramaKutusu" Grid.Column="0" PlaceholderText="Ürün adına göre ara…"
-                                     TextChanged="AramaKutusu_TextChanged" />
-                            <ComboBox x:Name="KategoriFiltresi" Grid.Column="1" HorizontalAlignment="Stretch"
-                                      SelectionChanged="Filtre_SelectionChanged" />
-                            <ComboBox x:Name="DurumFiltresi" Grid.Column="2" HorizontalAlignment="Stretch"
-                                      SelectionChanged="Filtre_SelectionChanged" />
-                            <Button x:Name="FiltreTemizleButonu" Grid.Column="3" Classes="dugme" Content="Filtreleri temizle"
-                                    Click="FiltreTemizleButonu_Click" />
-                        </Grid>
-
-                        <!-- Eksik ya da süresi geçmiş temel ihtiyaç uyarısı -->
-                        <Border x:Name="EksikPaneli" Grid.Row="1" IsVisible="False" Background="#FFF7ED"
-                                BorderBrush="#FED7AA" BorderThickness="1" CornerRadius="10" Padding="12,9">
-                            <TextBlock x:Name="EksikMetni" Foreground="#9A3412" FontSize="12.5" TextWrapping="Wrap" />
-                        </Border>
-
-                        <TextBlock x:Name="SonucMetni" Grid.Row="2" FontSize="12" Foreground="#6B7280" />
-
-                        <Panel Grid.Row="3">
-                            <ListBox x:Name="UrunListesi" Background="Transparent"
-                                     SelectionMode="Single"
-                                     SelectionChanged="UrunListesi_SelectionChanged">
-                                <ListBox.ItemTemplate>
-                                    <DataTemplate x:DataType="m:Urun">
-                                        <Grid ColumnDefinitions="Auto,Auto,*,Auto,Auto" ColumnSpacing="12">
-                                            <!-- Durum şeridi: satırın solundaki renkli çizgi -->
-                                            <Border Grid.Column="0" Width="4" Height="38" CornerRadius="2"
-                                                    Background="{Binding DurumYazi}" VerticalAlignment="Center" />
-                                            <!-- Kategori ikonu -->
-                                            <Border Grid.Column="1" Width="40" Height="40" CornerRadius="12"
-                                                    Background="{Binding IkonZemini}" VerticalAlignment="Center">
-                                                <PathIcon Data="{Binding Ikon}" Foreground="{Binding IkonRengi}" Width="18" Height="18" />
+                            <!-- TabloAlani: kategori değişince kısa bir süzülme animasyonuyla yenilenir -->
+                            <Panel x:Name="TabloAlani" Grid.Row="3">
+                                <ListBox x:Name="UrunListesi" Classes="tablo" Background="Transparent"
+                                         SelectionMode="Single"
+                                         SelectionChanged="UrunListesi_SelectionChanged">
+                                    <ListBox.ItemTemplate>
+                                        <DataTemplate x:DataType="m:Urun">
+                                            <Border BorderBrush="#EEF2F0" BorderThickness="0,0,0,1" Padding="0,9">
+                                                <Grid ColumnDefinitions="2.5*,1.4*,0.8*,1.1*,1.1*,1.5*" ColumnSpacing="10">
+                                                    <!-- Ürün: fotoğraf (yoksa kategori ikonu) + ad -->
+                                                    <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="10">
+                                                        <Border Width="36" Height="36" CornerRadius="10" ClipToBounds="True"
+                                                                Background="{Binding IkonZemini}">
+                                                            <Panel>
+                                                                <PathIcon Data="{Binding Ikon}" Foreground="{Binding IkonRengi}" Width="15" Height="15"
+                                                                          IsVisible="{Binding ResimYok}" />
+                                                                <Image Source="{Binding Resim}" Stretch="UniformToFill" />
+                                                            </Panel>
+                                                        </Border>
+                                                        <TextBlock Text="{Binding Ad}" FontSize="13.5" FontWeight="SemiBold" Foreground="#0F172A"
+                                                                   VerticalAlignment="Center" TextTrimming="CharacterEllipsis" MaxWidth="210" />
+                                                    </StackPanel>
+                                                    <TextBlock Grid.Column="1" Text="{Binding Kategori}" FontSize="12.5" Foreground="#475569"
+                                                               VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                                                    <TextBlock Grid.Column="2" Text="{Binding Miktar, StringFormat='{}{0} adet'}" FontSize="12.5"
+                                                               Foreground="#475569" VerticalAlignment="Center" />
+                                                    <TextBlock Grid.Column="3" Text="{Binding SktMetni}" FontSize="12.5" Foreground="#0F172A"
+                                                               VerticalAlignment="Center" />
+                                                    <TextBlock Grid.Column="4" Text="{Binding KalanMetni}" FontSize="12.5" Foreground="#64748B"
+                                                               VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                                                    <!-- Durum: renkli nokta + yazı -->
+                                                    <Border Grid.Column="5" Background="{Binding DurumArkaPlan}" CornerRadius="999" Padding="9,4"
+                                                            HorizontalAlignment="Left" VerticalAlignment="Center">
+                                                        <StackPanel Orientation="Horizontal" Spacing="6">
+                                                            <Ellipse Width="7" Height="7" Fill="{Binding DurumYazi}" VerticalAlignment="Center" />
+                                                            <TextBlock Text="{Binding DurumKisa}" Foreground="{Binding DurumYazi}" FontSize="11.5"
+                                                                       FontWeight="SemiBold" TextTrimming="CharacterEllipsis" />
+                                                        </StackPanel>
+                                                    </Border>
+                                                </Grid>
                                             </Border>
-                                            <StackPanel Grid.Column="2" Spacing="2" VerticalAlignment="Center">
-                                                <TextBlock Text="{Binding Ad}" FontSize="14" FontWeight="SemiBold"
-                                                           Foreground="#111827" TextTrimming="CharacterEllipsis" />
-                                                <TextBlock Text="{Binding AltBilgi}" FontSize="12" Foreground="#6B7280" />
-                                            </StackPanel>
-                                            <StackPanel Grid.Column="3" VerticalAlignment="Center">
-                                                <TextBlock Text="{Binding SktMetni}" FontSize="13" HorizontalAlignment="Right"
-                                                           Foreground="#111827" />
-                                                <TextBlock Text="{Binding KalanMetni}" FontSize="12" HorizontalAlignment="Right"
-                                                           Foreground="#6B7280" />
-                                            </StackPanel>
-                                            <Border Grid.Column="4" Background="{Binding DurumArkaPlan}" CornerRadius="999"
-                                                    Padding="10,4" MinWidth="168" VerticalAlignment="Center">
-                                                <TextBlock Text="{Binding Durum}" Foreground="{Binding DurumYazi}"
-                                                           FontSize="12" FontWeight="SemiBold" HorizontalAlignment="Center" />
-                                            </Border>
-                                        </Grid>
-                                    </DataTemplate>
-                                </ListBox.ItemTemplate>
-                            </ListBox>
+                                        </DataTemplate>
+                                    </ListBox.ItemTemplate>
+                                </ListBox>
 
-                            <!-- Liste boşken gösterilen bölüm -->
-                            <StackPanel x:Name="BosDurumPaneli" IsVisible="False" Spacing="10"
-                                        HorizontalAlignment="Center" VerticalAlignment="Center">
-                                <Border Width="76" Height="76" CornerRadius="38" Background="#FFF7ED" HorizontalAlignment="Center">
-                                    <PathIcon Data="{x:Static m:KategoriStili.CantaIkonu}" Foreground="#EA580C" Width="34" Height="34" />
+                                <!-- Liste boşken gösterilen bölüm -->
+                                <StackPanel x:Name="BosDurumPaneli" IsVisible="False" Spacing="10"
+                                            HorizontalAlignment="Center" VerticalAlignment="Center">
+                                    <Border Width="76" Height="76" CornerRadius="38" Background="#E7F5EE" HorizontalAlignment="Center">
+                                        <PathIcon Data="{x:Static m:KategoriStili.CantaIkonu}" Foreground="#0F8A5F" Width="34" Height="34" />
+                                    </Border>
+                                    <TextBlock x:Name="BosListeBaslik" FontSize="16" FontWeight="SemiBold" Foreground="#334155"
+                                               HorizontalAlignment="Center" />
+                                    <TextBlock x:Name="BosListeMetni" FontSize="13" Foreground="#94A3B8" TextAlignment="Center"
+                                               TextWrapping="Wrap" MaxWidth="340" HorizontalAlignment="Center" />
+                                </StackPanel>
+                            </Panel>
+
+                            <!-- Alt satır: kaç ürün gösteriliyor + sayfa numaraları -->
+                            <Grid Grid.Row="4" ColumnDefinitions="*,Auto">
+                                <TextBlock x:Name="SonucMetni" FontSize="12" Foreground="#64748B" VerticalAlignment="Center" />
+                                <Border Grid.Column="1" Background="#F4F7F5" CornerRadius="999" Padding="4">
+                                    <StackPanel x:Name="SayfaPaneli" Orientation="Horizontal" Spacing="4" />
                                 </Border>
-                                <TextBlock x:Name="BosListeBaslik" FontSize="16" FontWeight="SemiBold" Foreground="#374151"
-                                           HorizontalAlignment="Center" />
-                                <TextBlock x:Name="BosListeMetni" FontSize="13" Foreground="#9CA3AF" TextAlignment="Center"
-                                           TextWrapping="Wrap" MaxWidth="320" HorizontalAlignment="Center" />
-                            </StackPanel>
-                        </Panel>
-                    </Grid>
-                </Border>
-            </Grid>
+                            </Grid>
+                        </Grid>
+                    </Border>
 
-            <!-- ===================== ALT: Kayıt dosyası ===================== -->
-            <Grid Grid.Row="2" ColumnDefinitions="*,Auto" ColumnSpacing="12" Margin="4,0">
-                <TextBlock x:Name="DosyaYoluMetni" Grid.Column="0" VerticalAlignment="Center"
-                           FontSize="11" Foreground="#9CA3AF" TextTrimming="CharacterEllipsis" />
-                <Button x:Name="DosyayiAcButonu" Grid.Column="1" Classes="dugme" Content="JSON dosyasını aç" Background="White"
-                        Padding="10,5" FontSize="12" Click="DosyayiAcButonu_Click" />
+                    <!-- ===== Ürün formu. Alanlar kayabilir, butonlar kartın altında sabit kalır. ===== -->
+                    <Border Grid.Column="1" Classes="kart">
+                        <Grid RowDefinitions="*,Auto" RowSpacing="14">
+                            <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+                                <StackPanel Spacing="12" Margin="0,0,14,0">
+                                    <StackPanel Spacing="2">
+                                        <TextBlock x:Name="FormBasligi" Text="Yeni ürün ekle" FontSize="17" FontWeight="Bold" Foreground="#0F172A" />
+                                        <TextBlock x:Name="FormAltBasligi" Text="Zorunlu alanlar * ile işaretli."
+                                                   FontSize="12" Foreground="#64748B" TextWrapping="Wrap" />
+                                    </StackPanel>
+
+                                    <StackPanel>
+                                        <TextBlock Classes="etiket" Text="Ürün adı *" />
+                                        <!-- Yazarken kütüphaneden öneriler açılır (FilterMode="Custom": Türkçe eşleştirme kodda) -->
+                                        <AutoCompleteBox x:Name="AdKutusu" PlaceholderText="Örn. Su 1,5 L, el feneri, kedi maması…"
+                                                         MaxLength="60" FilterMode="Custom" MinimumPrefixLength="2" />
+                                    </StackPanel>
+
+                                    <!-- Ürün fotoğrafı: kütüphaneden, internetten ya da kullanıcının bilgisayarından -->
+                                    <StackPanel>
+                                        <TextBlock Classes="etiket" Text="Fotoğraf" />
+                                        <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
+                                            <Border Grid.Column="0" Width="84" Height="84" CornerRadius="16" ClipToBounds="True"
+                                                    Background="#F4F7F5" BorderBrush="#E2E8E5" BorderThickness="1">
+                                                <Panel>
+                                                    <PathIcon x:Name="FotoYerTutucu" Data="{x:Static m:KategoriStili.CantaIkonu}"
+                                                              Foreground="#CBD5D1" Width="28" Height="28" />
+                                                    <Image x:Name="FotoOnizleme" Stretch="UniformToFill" />
+                                                    <Border x:Name="FotoYukleniyor" IsVisible="False" Background="#CCFFFFFF">
+                                                        <ProgressBar IsIndeterminate="True" Width="54" MinWidth="0"
+                                                                     VerticalAlignment="Center" HorizontalAlignment="Center" />
+                                                    </Border>
+                                                </Panel>
+                                            </Border>
+                                            <StackPanel Grid.Column="1" Spacing="8" VerticalAlignment="Center">
+                                                <TextBlock x:Name="FotoBilgisi" FontSize="11.5" Foreground="#64748B" TextWrapping="Wrap"
+                                                           Text="Ürün adını yazınca fotoğraf kütüphaneden ya da internetten kendiliğinden gelir." />
+                                                <StackPanel Orientation="Horizontal" Spacing="6">
+                                                    <Button Classes="dugme cip" Content="Fotoğraf seç" Click="FotografSecButonu_Click" />
+                                                    <Button x:Name="FotoKaldirButonu" Classes="dugme cip" Content="Kaldır"
+                                                            IsEnabled="False" Click="FotoKaldirButonu_Click" />
+                                                </StackPanel>
+                                            </StackPanel>
+                                        </Grid>
+                                    </StackPanel>
+
+                                    <Grid ColumnDefinitions="*,110" ColumnSpacing="10">
+                                        <StackPanel Grid.Column="0">
+                                            <TextBlock Classes="etiket" Text="Kategori *" />
+                                            <ComboBox x:Name="KategoriKutusu" PlaceholderText="Kategori seçin" HorizontalAlignment="Stretch" />
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="1">
+                                            <TextBlock Classes="etiket" Text="Miktar *" />
+                                            <TextBox x:Name="MiktarKutusu" PlaceholderText="örn. 6" MaxLength="5" />
+                                        </StackPanel>
+                                    </Grid>
+
+                                    <StackPanel Spacing="8">
+                                        <TextBlock Classes="etiket" Text="Son kullanma tarihi *" Margin="0" />
+                                        <CalendarDatePicker x:Name="SktSecici"
+                                                            HorizontalAlignment="Stretch"
+                                                            SelectedDateFormat="Custom"
+                                                            CustomDateFormatString="dd.MM.yyyy"
+                                                            PlaceholderText="gg.aa.yyyy" />
+                                        <!-- Tarih kısayolları: bugünden itibaren 6 ay / 1 yıl / 2 yıl -->
+                                        <StackPanel Orientation="Horizontal" Spacing="6">
+                                            <TextBlock Text="Hızlı seç:" FontSize="12" Foreground="#64748B" VerticalAlignment="Center" />
+                                            <Button Classes="dugme cip" Content="+6 ay" Tag="6" Click="TarihKisayolu_Click" />
+                                            <Button Classes="dugme cip" Content="+1 yıl" Tag="12" Click="TarihKisayolu_Click" />
+                                            <Button Classes="dugme cip" Content="+2 yıl" Tag="24" Click="TarihKisayolu_Click" />
+                                        </StackPanel>
+                                        <CheckBox x:Name="SktYokKutusu" Content="Son kullanma tarihi yok (el feneri, düdük…)"
+                                                  IsCheckedChanged="SktYokKutusu_IsCheckedChanged" />
+                                    </StackPanel>
+
+                                    <StackPanel>
+                                        <TextBlock Classes="etiket" Text="Not" />
+                                        <TextBox x:Name="NotKutusu" PlaceholderText="İsteğe bağlı (ör. çantanın ön cebinde)"
+                                                 AcceptsReturn="True" TextWrapping="Wrap" Height="56" MaxLength="200" />
+                                    </StackPanel>
+                                </StackPanel>
+                            </ScrollViewer>
+
+                            <StackPanel Grid.Row="1" Spacing="10">
+                                <!-- Doğrulama hataları burada listelenir -->
+                                <Border x:Name="HataPaneli" IsVisible="False" Background="#FEF2F2"
+                                        BorderBrush="#FCA5A5" BorderThickness="1" CornerRadius="12" Padding="12,10">
+                                    <TextBlock x:Name="HataMetni" Foreground="#B91C1C" FontSize="12.5" TextWrapping="Wrap" />
+                                </Border>
+
+                                <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="8" RowSpacing="8">
+                                    <Button x:Name="EkleButonu" Grid.Row="0" Grid.Column="0" Classes="dugme birincil"
+                                            Content="Ekle" HorizontalAlignment="Stretch" Click="EkleButonu_Click" />
+                                    <Button x:Name="GuncelleButonu" Grid.Row="0" Grid.Column="1" Classes="dugme"
+                                            Content="Güncelle" HorizontalAlignment="Stretch" Click="GuncelleButonu_Click" />
+                                    <Button x:Name="SilButonu" Grid.Row="1" Grid.Column="0" Classes="dugme tehlike"
+                                            Content="Sil" HorizontalAlignment="Stretch" Click="SilButonu_Click" />
+                                    <Button x:Name="TemizleButonu" Grid.Row="1" Grid.Column="1" Classes="dugme"
+                                            Content="Formu temizle" HorizontalAlignment="Stretch" Click="TemizleButonu_Click" />
+                                </Grid>
+
+                                <TextBlock x:Name="DetayMetni" FontSize="12" Foreground="#64748B" TextWrapping="Wrap" />
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+                </Grid>
             </Grid>
         </Grid>
 
         <!-- ===================== Bildirim (toast): işlem sonucu, birkaç saniye sonra kaybolur ===================== -->
-        <Border x:Name="Bildirim" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,28,56"
-                IsHitTestVisible="False" Background="White" CornerRadius="12" Padding="14,12" MaxWidth="440"
-                BorderBrush="#E5E7EB" BorderThickness="1"
-                BoxShadow="0 12 32 0 #26000000, 0 2 6 0 #14000000">
+        <Border x:Name="Bildirim" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,30,30"
+                IsHitTestVisible="False" Background="White" CornerRadius="14" Padding="14,12" MaxWidth="440"
+                BorderBrush="#E2E8E5" BorderThickness="1"
+                BoxShadow="0 12 32 0 #260F172A, 0 2 6 0 #140F172A">
             <Grid ColumnDefinitions="Auto,*" ColumnSpacing="12">
                 <Border x:Name="BildirimIkonZemini" Width="28" Height="28" CornerRadius="14" Background="#DCFCE7"
                         VerticalAlignment="Center">
                     <PathIcon x:Name="BildirimIkonu" Width="13" Height="13" Foreground="#166534" />
                 </Border>
                 <TextBlock x:Name="BildirimMetni" Grid.Column="1" VerticalAlignment="Center" TextWrapping="Wrap"
-                           FontSize="13" FontWeight="SemiBold" Foreground="#111827" />
+                           FontSize="13" FontWeight="SemiBold" Foreground="#0F172A" />
             </Grid>
         </Border>
     </Panel>

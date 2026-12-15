@@ -1,0 +1,3013 @@
+[
+ {
+  "ad": "İçme suyu",
+  "kategori": "Su",
+  "anahtarlar": [
+   "su",
+   "pet şişe su",
+   "şişe su",
+   "pet su",
+   "damacana su"
+  ],
+  "foto": "icme-suyu.jpg",
+  "fotoYazari": "Alabama Extension",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Water_Bottle_(51308317077).jpg"
+ },
+ {
+  "ad": "Su bidonu",
+  "kategori": "Su",
+  "anahtarlar": [
+   "bidon",
+   "damacana",
+   "su tankı",
+   "jerrycan"
+  ],
+  "foto": "su-bidonu.jpg",
+  "fotoYazari": "No machine-readable author provided. JohnM assumed (based on copyright claims).",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Jerrycan.JPG"
+ },
+ {
+  "ad": "Maden suyu",
+  "kategori": "Su",
+  "anahtarlar": [
+   "soda",
+   "mineral su"
+  ],
+  "foto": "maden-suyu.jpg",
+  "fotoYazari": "Nevit Dilmen (talk)",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Drinking_glass_00118.gif"
+ },
+ {
+  "ad": "Su arıtma tableti",
+  "kategori": "Su",
+  "anahtarlar": [
+   "arıtma tableti",
+   "klor tableti",
+   "su arıtma"
+  ],
+  "foto": "su-aritma-tableti.jpg",
+  "fotoYazari": "Joe K.",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Water_purification_unit.JPG"
+ },
+ {
+  "ad": "Su filtresi",
+  "kategori": "Su",
+  "anahtarlar": [
+   "filtreli şişe",
+   "arıtma filtresi"
+  ],
+  "foto": "su-filtresi.jpg",
+  "fotoYazari": "Fanti Salms",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Under-sink_Water_Filter_System.jpg"
+ },
+ {
+  "ad": "Matara",
+  "kategori": "Su",
+  "anahtarlar": [
+   "suluk",
+   "kamp matarası"
+  ],
+  "foto": "matara.jpg",
+  "fotoYazari": "Ashley Pomeroy",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Military_Canteen_7984.jpg"
+ },
+ {
+  "ad": "Meyve suyu",
+  "kategori": "Su",
+  "anahtarlar": [
+   "meyve suyu kutusu",
+   "portakal suyu"
+  ],
+  "foto": "meyve-suyu.jpg",
+  "fotoYazari": "Agricultural Research Service",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Orange_juice_1.jpg"
+ },
+ {
+  "ad": "Ayran",
+  "kategori": "Su",
+  "anahtarlar": [],
+  "foto": "ayran.jpg",
+  "fotoYazari": "Mavigogun",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Fresh_ayran.jpg"
+ },
+ {
+  "ad": "Süt",
+  "kategori": "Su",
+  "anahtarlar": [
+   "uzun ömürlü süt",
+   "kutu süt"
+  ],
+  "foto": "sut.jpg",
+  "fotoYazari": "NIAID",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Glass_of_Milk_(33657535532).jpg"
+ },
+ {
+  "ad": "Elektrolit içeceği",
+  "kategori": "Su",
+  "anahtarlar": [
+   "sporcu içeceği",
+   "izotonik içecek"
+  ],
+  "foto": "elektrolit-icecegi.jpg",
+  "fotoYazari": "SecretName101",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Gatorade_185838.jpg"
+ },
+ {
+  "ad": "Konserve",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "konserve kutusu",
+   "hazır konserve"
+  ],
+  "foto": "konserve.jpg",
+  "fotoYazari": "Sun Ladder",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Empty_tin_can2009-01-19.jpg"
+ },
+ {
+  "ad": "Ton balığı konservesi",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "ton balığı",
+   "konserve ton balığı",
+   "balık konservesi"
+  ],
+  "foto": "ton-baligi-konservesi.jpg",
+  "fotoYazari": "Sevela.p",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Tuna_can_(2).jpg"
+ },
+ {
+  "ad": "Sardalya konservesi",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "sardalya",
+   "sardalye"
+  ],
+  "foto": "sardalya-konservesi.jpg",
+  "fotoYazari": "Tamorlan",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Chicharros_en_escabeche.jpg"
+ },
+ {
+  "ad": "Kuru fasulye konservesi",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "kuru fasulye",
+   "fasulye konservesi",
+   "nohut konservesi"
+  ],
+  "foto": "kuru-fasulye-konservesi.jpg",
+  "fotoYazari": "Mk2010",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Baked_beans_in_tomato_sauce.jpg"
+ },
+ {
+  "ad": "Bisküvi",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "kurabiye",
+   "petibör"
+  ],
+  "foto": "biskuvi.jpeg",
+  "fotoYazari": "GOLDIEM J",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Bourbon_and_Custard_Cream.jpeg"
+ },
+ {
+  "ad": "Kraker",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "tuzlu kraker"
+  ],
+  "foto": "kraker.jpg",
+  "fotoYazari": "Giovanni JL from Singapore",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Crackers_with_herring_and_garlic_sauce.jpg"
+ },
+ {
+  "ad": "Galeta",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "peksimet",
+   "kuru ekmek"
+  ],
+  "foto": "galeta.jpg",
+  "fotoYazari": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims).",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Zwieback-1.jpg"
+ },
+ {
+  "ad": "Ekmek",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "paketli ekmek",
+   "tost ekmeği"
+  ],
+  "foto": "ekmek.jpg",
+  "fotoYazari": "3268zauber",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG"
+ },
+ {
+  "ad": "Kuru üzüm",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "üzüm kurusu"
+  ],
+  "foto": "kuru-uzum.jpg",
+  "fotoYazari": "Paweł Kuźniar (Jojo_1, Jojo)",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Raisins_01.jpg"
+ },
+ {
+  "ad": "Kuru kayısı",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "kayısı kurusu"
+  ],
+  "foto": "kuru-kayisi.jpg",
+  "fotoYazari": "Andrey Butko",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Ab_food_04.jpg"
+ },
+ {
+  "ad": "Kuru incir",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "incir"
+  ],
+  "foto": "kuru-incir.jpg",
+  "fotoYazari": "Trew, C.J",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Ficus_carica_L,_1771.jpg"
+ },
+ {
+  "ad": "Hurma",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "hurma.jpg",
+  "fotoYazari": "Nepenthes",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Dates005.jpg"
+ },
+ {
+  "ad": "Fındık",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "findik.jpg",
+  "fotoYazari": "Ivar Leidus",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Hazelnuts_(Corylus_avellana)_-_whole_with_kernels_(cropped2).jpg"
+ },
+ {
+  "ad": "Ceviz",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "ceviz.jpg",
+  "fotoYazari": "Ivar Leidus",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Walnuts_-_whole_and_open_with_halved_kernel.jpg"
+ },
+ {
+  "ad": "Badem",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "badem.jpg",
+  "fotoYazari": "Ivar Leidus",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg"
+ },
+ {
+  "ad": "Yer fıstığı",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "fıstık",
+   "fıstık ezmesi"
+  ],
+  "foto": "yer-fistigi.jpg",
+  "fotoYazari": "Sanjay Acharya",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg"
+ },
+ {
+  "ad": "Kuruyemiş",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "karışık kuruyemiş",
+   "çerez"
+  ],
+  "foto": "kuruyemis.jpg",
+  "fotoYazari": "User:Melchoir",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Mixed_nuts_small_white1.jpg"
+ },
+ {
+  "ad": "Leblebi",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "leblebi.jpg",
+  "fotoYazari": "Physicistjedi",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Leblebi.jpg"
+ },
+ {
+  "ad": "Enerji barı",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "protein bar",
+   "granola bar",
+   "müsli bar"
+  ],
+  "foto": "enerji-bari.jpg",
+  "fotoYazari": "Mx. Granger",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Three_protein_bars,_two_cut_in_half.jpg"
+ },
+ {
+  "ad": "Çikolata",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "gofret",
+   "bitter çikolata"
+  ],
+  "foto": "cikolata.jpg",
+  "fotoYazari": "Lynnereal",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg"
+ },
+ {
+  "ad": "Bal",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "bal.jpg",
+  "fotoYazari": "Scott Bauer, USDA ARS",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg"
+ },
+ {
+  "ad": "Reçel",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "marmelat"
+  ],
+  "foto": "recel.jpg",
+  "fotoYazari": "毒島みるく",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Fruits_jam_variants.jpg"
+ },
+ {
+  "ad": "Helva",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "tahin helvası"
+  ],
+  "foto": "helva.jpg",
+  "fotoYazari": "Shuhrenataxmedov",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Orient_sweets_(special_halva)_Samarkand,_Siyab.jpg"
+ },
+ {
+  "ad": "Tahin",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "tahin.jpg",
+  "fotoYazari": "Gilabrand",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Tahina.JPG"
+ },
+ {
+  "ad": "Pekmez",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "üzüm pekmezi"
+  ],
+  "foto": "pekmez.jpg",
+  "fotoYazari": "Badagnani",
+  "lisans": "CC BY 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Blackstrapmolasses.JPG"
+ },
+ {
+  "ad": "Peynir",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "üçgen peynir",
+   "kaşar"
+  ],
+  "foto": "peynir.jpg",
+  "fotoYazari": "Tim Reckmann",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg"
+ },
+ {
+  "ad": "Zeytin",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "zeytin.jpg",
+  "fotoYazari": "en:User:Nickfraser",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg"
+ },
+ {
+  "ad": "Sucuk",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "sucuk.jpg",
+  "fotoYazari": "Rainer Zenz",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Sucuk-1.jpg"
+ },
+ {
+  "ad": "Pastırma",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "pastirma.jpg",
+  "fotoYazari": "RosarioVanTulpe",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Basturma_or_Pastroma_from_Armenia_2.JPG"
+ },
+ {
+  "ad": "Hazır çorba",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "paket çorba",
+   "çorba"
+  ],
+  "foto": "hazir-corba.jpg",
+  "fotoYazari": "William Christiansen",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Singapore_Curry_Flavoured_Noodles,_-Mar._2011_a.jpg"
+ },
+ {
+  "ad": "Hazır erişte",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "noodle",
+   "erişte",
+   "hazır noodle"
+  ],
+  "foto": "hazir-eriste.jpg",
+  "fotoYazari": "Takeaway",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg"
+ },
+ {
+  "ad": "Makarna",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "spagetti"
+  ],
+  "foto": "makarna.jpg",
+  "fotoYazari": "David Adam Kess",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg"
+ },
+ {
+  "ad": "Pirinç",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "pilavlık pirinç"
+  ],
+  "foto": "pirinc.jpg",
+  "fotoYazari": "China News Service",
+  "lisans": "CC BY 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg"
+ },
+ {
+  "ad": "Bulgur",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "bulgur.jpg",
+  "fotoYazari": "Myself",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Bulgur.jpg"
+ },
+ {
+  "ad": "Mısır gevreği",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "kahvaltılık gevrek",
+   "gevrek"
+  ],
+  "foto": "misir-gevregi.jpg",
+  "fotoYazari": "Unknown photographer/artist",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:NCI_Visuals_Food_Meal_Breakfast.jpg"
+ },
+ {
+  "ad": "Yulaf ezmesi",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "yulaf"
+  ],
+  "foto": "yulaf-ezmesi.jpg",
+  "fotoYazari": "en:user:Hankwang",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Rolled_oats.jpg"
+ },
+ {
+  "ad": "Hazır yemek",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "askeri yemek",
+   "kumanya",
+   "hazır yemek paketi"
+  ],
+  "foto": "hazir-yemek.jpg",
+  "fotoYazari": "Ashley Pomeroy",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:MRE_7862.jpg"
+ },
+ {
+  "ad": "Bebek maması",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "kavanoz mama",
+   "ek gıda"
+  ],
+  "foto": "bebek-mamasi.jpg",
+  "fotoYazari": "Alpha",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cauliflower_puree.jpg"
+ },
+ {
+  "ad": "Bebek sütü",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "devam sütü",
+   "biberon maması",
+   "formül mama"
+  ],
+  "foto": "bebek-sutu.jpg",
+  "fotoYazari": "국립국어원",
+  "lisans": "CC BY-SA 2.0 kr",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Infant_formula.jpg"
+ },
+ {
+  "ad": "Kedi maması",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "kedi yemi"
+  ],
+  "foto": "kedi-mamasi.jpg",
+  "fotoYazari": "GF38storic",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Gastrointestinal_Haiball_cat_dry_food_(Royal_Canin).jpg"
+ },
+ {
+  "ad": "Köpek maması",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "köpek yemi"
+  ],
+  "foto": "kopek-mamasi.jpg",
+  "fotoYazari": "James Redekop",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Dog_food_in_a_bowl.jpg"
+ },
+ {
+  "ad": "Kuş yemi",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "kus-yemi.jpg",
+  "fotoYazari": "Johntex",
+  "lisans": "CC BY 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Bird_seed_mixture_in_feeder.jpg"
+ },
+ {
+  "ad": "Kesme şeker",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "şeker",
+   "toz şeker"
+  ],
+  "foto": "kesme-seker.jpg",
+  "fotoYazari": "Dietmar Rabich",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:W%C3%BCrfelzucker_--_2018_--_3582.jpg"
+ },
+ {
+  "ad": "Tuz",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "sofra tuzu"
+  ],
+  "foto": "tuz.jpg",
+  "fotoYazari": "James St. John",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Rock_salt_(halitite)_(Billianwala_Salt_Member,_Salt_Range_Formation,_Ediacaran_to_Lower_Cambrian;_Khewra_Salt_Mine,_Salt_Range,_Pakistan)_14.jpg"
+ },
+ {
+  "ad": "Çay",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "poşet çay",
+   "demlik poşet"
+  ],
+  "foto": "cay.jpg",
+  "fotoYazari": "André Karwath aka Aka",
+  "lisans": "CC BY-SA 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Tea_bags.jpg"
+ },
+ {
+  "ad": "Hazır kahve",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "kahve",
+   "granül kahve"
+  ],
+  "foto": "hazir-kahve.jpg",
+  "fotoYazari": "Editor at Large",
+  "lisans": "CC BY-SA 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Instant_coffee.jpg"
+ },
+ {
+  "ad": "Sakız",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "çiklet"
+  ],
+  "foto": "sakiz.jpg",
+  "fotoYazari": "Lusheeta",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Chewing_gum_stick.jpg"
+ },
+ {
+  "ad": "Lokum",
+  "kategori": "Gıda",
+  "anahtarlar": [],
+  "foto": "lokum.jpg",
+  "fotoYazari": "Quick fix",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:TurkishDelightDisplay.jpg"
+ },
+ {
+  "ad": "Şekerleme",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "akide şekeri",
+   "lolipop",
+   "bonbon"
+  ],
+  "foto": "sekerleme.jpg",
+  "fotoYazari": "Elisa Azzali",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Candy_in_Damascus.jpg"
+ },
+ {
+  "ad": "Cips",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "patates cipsi"
+  ],
+  "foto": "cips.jpg",
+  "fotoYazari": "Evan-Amos for those who dont know, this guy wrote this",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Potato-Chips.jpg"
+ },
+ {
+  "ad": "Konserve meyve",
+  "kategori": "Gıda",
+  "anahtarlar": [
+   "meyve konservesi",
+   "komposto"
+  ],
+  "foto": "konserve-meyve.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:PreservedFood1.jpg"
+ },
+ {
+  "ad": "İlk yardım çantası",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "ilk yardım seti",
+   "ecza çantası",
+   "ilkyardım çantası"
+  ],
+  "foto": "ilk-yardim-cantasi.jpg",
+  "fotoYazari": "Owain Davies",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:British_Red_Cross_First_Aid_Kits.jpg"
+ },
+ {
+  "ad": "Yara bandı",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "band",
+   "hansaplast",
+   "yara bantı"
+  ],
+  "foto": "yara-bandi.jpg",
+  "fotoYazari": "Photograph by Rama",
+  "lisans": "CeCILL",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Sparadrap_2.jpg"
+ },
+ {
+  "ad": "Gazlı bez",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "steril gazlı bez",
+   "spanç"
+  ],
+  "foto": "gazli-bez.png",
+  "fotoYazari": "Keithf2008 (Wikimedia Commons) / Kei_Jo (Wikipedia)",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:An_Adhesive_Dressing_showed_in_both_its_packaging_and_application_on_a_patient.png"
+ },
+ {
+  "ad": "Sargı bezi",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "sargı",
+   "rulo sargı"
+  ],
+  "foto": "sargi-bezi.png",
+  "fotoYazari": "im_tau",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Gauze_bandage.png"
+ },
+ {
+  "ad": "Elastik bandaj",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "elastik sargı",
+   "esnek bandaj"
+  ],
+  "foto": "elastik-bandaj.jpg",
+  "fotoYazari": "Jacek Halicki",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:2023_Opaski_Hartmann_P%C3%BCtterbinde.jpg"
+ },
+ {
+  "ad": "Üçgen sargı",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "kol askısı"
+  ],
+  "foto": "ucgen-sargi.png",
+  "fotoYazari": "im_tau",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Gauze_bandage.png"
+ },
+ {
+  "ad": "Flaster",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "tıbbi bant",
+   "cerrahi bant"
+  ],
+  "foto": "flaster.jpg",
+  "fotoYazari": "Hex",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Albupore_surgical_tape.jpg"
+ },
+ {
+  "ad": "Pamuk",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "hidrofil pamuk"
+  ],
+  "foto": "pamuk.jpg",
+  "fotoYazari": "Elkagye",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Vatta2.jpg"
+ },
+ {
+  "ad": "Antiseptik solüsyon",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "antiseptik",
+   "batikon",
+   "povidon iyot",
+   "tentürdiyot",
+   "iyot"
+  ],
+  "foto": "antiseptik-solusyon.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:ExAntiseptic.jpg"
+ },
+ {
+  "ad": "Oksijenli su",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "hidrojen peroksit"
+  ],
+  "foto": "oksijenli-su.jpg",
+  "fotoYazari": "Alex Khimich",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Hydrogen_peroxyde_uk.jpg"
+ },
+ {
+  "ad": "Kolonya",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "limon kolonyası"
+  ],
+  "foto": "kolonya.jpg",
+  "fotoYazari": "Lars Engelmann",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Eine_Flasche_Kolonya.jpg"
+ },
+ {
+  "ad": "Tıbbi alkol",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "alkol",
+   "etil alkol"
+  ],
+  "foto": "tibbi-alkol.jpg",
+  "fotoYazari": "Craig Spurrier",
+  "lisans": "CC BY 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Rubbing_alcohol.JPG"
+ },
+ {
+  "ad": "Ağrı kesici",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "ağrı kesici ilaç",
+   "parol",
+   "parasetamol",
+   "ateş düşürücü",
+   "ilaç"
+  ],
+  "foto": "agri-kesici.jpg",
+  "fotoYazari": "Mk2010",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Medication_Paracetamol.JPG"
+ },
+ {
+  "ad": "İbuprofen",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "nurofen",
+   "pedifen"
+  ],
+  "foto": "ibuprofen.jpg",
+  "fotoYazari": "Derrick Coetzee (User:Dcoetzee)",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Pile_of_200mg_generic_Ibuprofen_tablets.jpg"
+ },
+ {
+  "ad": "Aspirin",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [],
+  "foto": "aspirin.jpg",
+  "fotoYazari": "Oxetane lacx",
+  "lisans": "CC BY 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Acetylsalicylic_acid.jpg"
+ },
+ {
+  "ad": "Antibiyotikli merhem",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "merhem",
+   "yara kremi",
+   "fucidin"
+  ],
+  "foto": "antibiyotikli-merhem.jpeg",
+  "fotoYazari": "Cnbrb",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Diprosalic_ointment_tube.jpeg"
+ },
+ {
+  "ad": "Yanık kremi",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "yanık merhemi",
+   "silverdin"
+  ],
+  "foto": "yanik-kremi.jpg",
+  "fotoYazari": "stux",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cream_in_round_container.jpg"
+ },
+ {
+  "ad": "Termometre",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "derece",
+   "ateş ölçer"
+  ],
+  "foto": "termometre.jpg",
+  "fotoYazari": "Anonimski",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Mercury_Thermometer.jpg"
+ },
+ {
+  "ad": "Makas",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "küçük makas"
+  ],
+  "foto": "makas.jpg",
+  "fotoYazari": "Doggerelblogger",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Standard_household_scissors.jpg"
+ },
+ {
+  "ad": "Cımbız",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [],
+  "foto": "cimbiz.jpg",
+  "fotoYazari": "Yapparina",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Tweezers_made_of_martensitic_stainless_steel_JIS_SUS410.jpg"
+ },
+ {
+  "ad": "Çengelli iğne",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [],
+  "foto": "cengelli-igne.jpg",
+  "fotoYazari": "Haragayato",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Safety_Pin.jpg"
+ },
+ {
+  "ad": "Tansiyon aleti",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "tansiyon ölçer"
+  ],
+  "foto": "tansiyon-aleti.jpg",
+  "fotoYazari": "Kilbosh",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:MMSA_Checking_Blood_Pressure.JPG"
+ },
+ {
+  "ad": "Şeker ölçüm cihazı",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "şeker ölçer",
+   "glukometre"
+  ],
+  "foto": "seker-olcum-cihazi.jpg",
+  "fotoYazari": "Christidy at English Wikipedia",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Glucose_meters.jpg"
+ },
+ {
+  "ad": "İnsülin kalemi",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "insülin"
+  ],
+  "foto": "insulin-kalemi.jpg",
+  "fotoYazari": "No machine-readable author provided. PerPlex assumed (based on copyright claims).",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Insulin_pen.JPG"
+ },
+ {
+  "ad": "Astım spreyi",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "inhaler",
+   "ventolin",
+   "fısfıs"
+  ],
+  "foto": "astim-spreyi.jpg",
+  "fotoYazari": "No machine-readable author provided. Mendel assumed (based on copyright claims).",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:AsthmaInhaler.jpg"
+ },
+ {
+  "ad": "Göz damlası",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "damla"
+  ],
+  "foto": "goz-damlasi.jpg",
+  "fotoYazari": "\"Applying Eye Drops\" by National Eye Institute (licensed under CC BY 2.0).",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Eye_drop.jpg"
+ },
+ {
+  "ad": "Kulak tıkacı",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [],
+  "foto": "kulak-tikaci.jpg",
+  "fotoYazari": "Your Best Digs",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Types_of_Earplugs.jpg"
+ },
+ {
+  "ad": "Tıbbi maske",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "maske",
+   "cerrahi maske"
+  ],
+  "foto": "tibbi-maske.jpg",
+  "fotoYazari": "NurseTogether",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Surgical_face_mask.jpg"
+ },
+ {
+  "ad": "Toz maskesi",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "n95 maske",
+   "ffp2 maske",
+   "ffp3 maske",
+   "n95"
+  ],
+  "foto": "toz-maskesi.jpg",
+  "fotoYazari": "Intropin (Mark Oniffrey)",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:1512-Cropped.jpg"
+ },
+ {
+  "ad": "Tek kullanımlık eldiven",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "tıbbi eldiven",
+   "lateks eldiven",
+   "nitril eldiven"
+  ],
+  "foto": "tek-kullanimlik-eldiven.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:USMC-120719-M-BC491-224.jpg"
+ },
+ {
+  "ad": "Turnike",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [],
+  "foto": "turnike.jpg",
+  "fotoYazari": "Fred W. Baker III",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:US_Army_soldier_demonstrates_the_proper_way_to_use_a_combat_action_tourniquet,_Nov._6,_2008_(081106-D-1852B-012).jpg"
+ },
+ {
+  "ad": "Atel",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "şişme atel"
+  ],
+  "foto": "atel.jpg",
+  "fotoYazari": "Pagemaker787",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Ankle_foot_orthosis_splint.JPG"
+ },
+ {
+  "ad": "Reçeteli ilaç",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "kronik ilaç",
+   "düzenli ilaç",
+   "ilaç kutusu",
+   "haftalık ilaç kutusu"
+  ],
+  "foto": "receteli-ilac.jpg",
+  "fotoYazari": "User:Stephane8888 (Stephane8888 Wiktionnaire)",
+  "lisans": "CC BY-SA 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Pilulier_semainier.JPG"
+ },
+ {
+  "ad": "Vitamin",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "multivitamin",
+   "c vitamini"
+  ],
+  "foto": "vitamin.jpg",
+  "fotoYazari": "Ragesoss",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg"
+ },
+ {
+  "ad": "Ağızdan sıvı tuz",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "ors",
+   "oral rehidrasyon"
+  ],
+  "foto": "agizdan-sivi-tuz.png",
+  "fotoYazari": "Sachinthonakkara",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Oral_rehydration_solution.xcf"
+ },
+ {
+  "ad": "Soğuk kompres",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "buz torbası",
+   "anlık soğuk kompres"
+  ],
+  "foto": "soguk-kompres.jpg",
+  "fotoYazari": "photo: Qurren (talk) Taken with Canon PowerShot G9 X",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Daiso_instant_cold_pack_300g.jpg"
+ },
+ {
+  "ad": "İshal ilacı",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "mide ilacı"
+  ],
+  "foto": "ishal-ilaci.jpg",
+  "fotoYazari": "Sage Ross",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:A_course_of_green_cefalexin_pills.jpg"
+ },
+ {
+  "ad": "Alerji ilacı",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "antihistaminik"
+  ],
+  "foto": "alerji-ilaci.png",
+  "fotoYazari": "Michiel4",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Pharmaceutical_Blister_Pack_b.png"
+ },
+ {
+  "ad": "Kas gevşetici krem",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [
+   "ağrı kremi",
+   "jel"
+  ],
+  "foto": "kas-gevsetici-krem.jpg",
+  "fotoYazari": "市井の人",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Hirudoid_soft_ointment_a.jpg"
+ },
+ {
+  "ad": "Steteskop",
+  "kategori": "İlk yardım ve ilaç",
+  "anahtarlar": [],
+  "foto": "steteskop.png",
+  "fotoYazari": "this version: Sonarpulse. origenal:Huji",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Stethoscope-2.png"
+ },
+ {
+  "ad": "El feneri",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "fener",
+   "cep feneri",
+   "led fener"
+  ],
+  "foto": "el-feneri.jpg",
+  "fotoYazari": "Brownse10",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:LED_Flashlights.jpg"
+ },
+ {
+  "ad": "Kafa lambası",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "kafa feneri"
+  ],
+  "foto": "kafa-lambasi.jpg",
+  "fotoYazari": "Eric T Gunther",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Black_Diamond_Spot_on_Half_Dome_Helmet.JPG"
+ },
+ {
+  "ad": "Pil",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "kalem pil",
+   "aa pil",
+   "aaa pil",
+   "ince pil",
+   "yedek pil"
+  ],
+  "foto": "pil.jpg",
+  "fotoYazari": "Lead holder",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:AA_matchstick-1.jpg"
+ },
+ {
+  "ad": "Şarjlı pil",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "şarj edilebilir pil"
+  ],
+  "foto": "sarjli-pil.jpg",
+  "fotoYazari": "RAIL P (RAIL.PHOTOGRAPHY)",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:IKEA_LADDA_rechargeable_AA-batteries.jpg"
+ },
+ {
+  "ad": "Powerbank",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "taşınabilir şarj",
+   "harici batarya",
+   "power bank"
+  ],
+  "foto": "powerbank.jpg",
+  "fotoYazari": "Obuezie",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Oraimo_power_bank.jpg"
+ },
+ {
+  "ad": "Şarj kablosu",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "usb kablo",
+   "telefon kablosu"
+  ],
+  "foto": "sarj-kablosu.jpg",
+  "fotoYazari": "Shubjt",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:USB_cable_with_twisttie.jpg"
+ },
+ {
+  "ad": "Güneş enerjili şarj cihazı",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "güneş paneli",
+   "solar şarj"
+  ],
+  "foto": "gunes-enerjili-sarj-cihazi.jpg",
+  "fotoYazari": "NJR ZA",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Solar_charger-001-front.jpg"
+ },
+ {
+  "ad": "Mum",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [],
+  "foto": "mum.jpg",
+  "fotoYazari": "LA2",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg"
+ },
+ {
+  "ad": "Kibrit",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "su geçirmez kibrit"
+  ],
+  "foto": "kibrit.jpg",
+  "fotoYazari": "Yann SEGALEN",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Friction_d%27une_allumette.jpg"
+ },
+ {
+  "ad": "Çakmak",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [],
+  "foto": "cakmak.jpg",
+  "fotoYazari": "Kimmo Palosaari",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:White_lighter_with_flame.JPG"
+ },
+ {
+  "ad": "Gaz lambası",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "idare lambası"
+  ],
+  "foto": "gaz-lambasi.jpg",
+  "fotoYazari": "Svante.tiren",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:A_kerosene_lamp_produced_by_the_factory_of_Karlskrona_Lampfabrik_in_Sweden_c._1890s.jpg"
+ },
+ {
+  "ad": "Kamp feneri",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "kamp lambası",
+   "fener lamba"
+  ],
+  "foto": "kamp-feneri.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:CNW_brakeman%27s_kerosene_lantern.JPG"
+ },
+ {
+  "ad": "Işık çubuğu",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "fosforlu çubuk",
+   "glow stick"
+  ],
+  "foto": "isik-cubugu.png",
+  "fotoYazari": "Pbroks13",
+  "lisans": "CC BY 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Glowstick.svg"
+ },
+ {
+  "ad": "Pilli radyo",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "radyo",
+   "cep radyosu"
+  ],
+  "foto": "pilli-radyo.jpg",
+  "fotoYazari": "Joe Haupt from USA",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Emerson_Model_888_Pioneer_8-Transistor_AM_Radio,_Made_in_the_USA,_Circa_1958_(21973868670).jpg"
+ },
+ {
+  "ad": "Dinamolu radyo",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "kurmalı radyo",
+   "el dinamolu radyo"
+  ],
+  "foto": "dinamolu-radyo.jpg",
+  "fotoYazari": "Morn",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Eton_FR300_emergency_crank_radio.jpg"
+ },
+ {
+  "ad": "Yedek cep telefonu",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "tuşlu telefon",
+   "yedek telefon"
+  ],
+  "foto": "yedek-cep-telefonu.jpg",
+  "fotoYazari": "True Tech Talk Time",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Samsung_C414.jpg"
+ },
+ {
+  "ad": "Telsiz",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "el telsizi"
+  ],
+  "foto": "telsiz.jpg",
+  "fotoYazari": "Wtshymanski at English Wikipedia",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Recreational_Walkie_Talkies.jpg"
+ },
+ {
+  "ad": "Jeneratör",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "taşınabilir jeneratör"
+  ],
+  "foto": "jenerator.jpg",
+  "fotoYazari": "Kristoferb",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Engine_Generator_Cart.jpg"
+ },
+ {
+  "ad": "Islak mendil",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "ıslak havlu"
+  ],
+  "foto": "islak-mendil.jpg",
+  "fotoYazari": "joho345",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Erfrischungstuch.jpg"
+ },
+ {
+  "ad": "Kağıt mendil",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "mendil",
+   "selpak",
+   "peçete"
+  ],
+  "foto": "kagit-mendil.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Box_of_Scotties_tissues.jpg"
+ },
+ {
+  "ad": "Tuvalet kağıdı",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "tuvalet-kagidi.jpg",
+  "fotoYazari": "Brandon Blinkenberg",
+  "lisans": "CC BY 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Toiletpapier_(Gobran111).jpg"
+ },
+ {
+  "ad": "Sabun",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "kalıp sabun",
+   "sıvı sabun"
+  ],
+  "foto": "sabun.jpg",
+  "fotoYazari": "Malene Thyssen, simplified by HLHJ",
+  "lisans": "CC BY 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg"
+ },
+ {
+  "ad": "El dezenfektanı",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "dezenfektan",
+   "el antiseptiği"
+  ],
+  "foto": "el-dezenfektani.jpg",
+  "fotoYazari": "Adoscam",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:COVID-19_au_B%C3%A9nin_flacons_de_gel_hydroalcoolique_sur_une_table1.jpg"
+ },
+ {
+  "ad": "Diş fırçası",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "dis-fircasi.jpg",
+  "fotoYazari": "Jonas Bergsten",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Toothbrush_20050716_004.jpg"
+ },
+ {
+  "ad": "Diş macunu",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "dis-macunu.jpg",
+  "fotoYazari": "Thegreenj",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg"
+ },
+ {
+  "ad": "Şampuan",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "sampuan.jpg",
+  "fotoYazari": "thejbird",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Hair_wash_with_shampoo.jpg"
+ },
+ {
+  "ad": "Kuru şampuan",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "kuru-sampuan.jpg",
+  "fotoYazari": "KingaNBM",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Andrelon_dry_hairwash_Virotan_against_hairloss_and_dandruff,_1940s.JPG"
+ },
+ {
+  "ad": "Havlu",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "mikrofiber havlu"
+  ],
+  "foto": "havlu.jpg",
+  "fotoYazari": "User:Mattes",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Zusammengelegte_Handt%C3%BCcher.jpg"
+ },
+ {
+  "ad": "Hijyenik ped",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "ped",
+   "kadın pedi"
+  ],
+  "foto": "hijyenik-ped.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Sanitary_towel.jpg"
+ },
+ {
+  "ad": "Tampon",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "tampon.jpg",
+  "fotoYazari": "TitiNicola",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Gestion_menstrual_tampon_toallitas_menstruaci%C3%B3n_periodicas_06.jpg"
+ },
+ {
+  "ad": "Bebek bezi",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "çocuk bezi",
+   "yetişkin bezi",
+   "hasta bezi",
+   "bez"
+  ],
+  "foto": "bebek-bezi.jpg",
+  "fotoYazari": "Coop41",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Disposablediaper.JPG"
+ },
+ {
+  "ad": "Çöp torbası",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "çöp poşeti",
+   "poşet"
+  ],
+  "foto": "cop-torbasi.jpg",
+  "fotoYazari": "Daniel Stockman",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Trash_bin_in_Paris.jpg"
+ },
+ {
+  "ad": "Tıraş bıçağı",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "jilet"
+  ],
+  "foto": "tiras-bicagi.jpg",
+  "fotoYazari": "Marcus Wengenroth",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Quattro_Titanium_Energy.jpg"
+ },
+ {
+  "ad": "Tarak",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "fırça tarak"
+  ],
+  "foto": "tarak.jpg",
+  "fotoYazari": "Crisco 1492",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Plastic_comb,_2015-06-07.jpg"
+ },
+ {
+  "ad": "Deodorant",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "deodorant.jpg",
+  "fotoYazari": "Armbrust",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Old_spice_deodorant_body_spray.jpg"
+ },
+ {
+  "ad": "Portatif tuvalet",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "seyyar tuvalet",
+   "kimyasal tuvalet"
+  ],
+  "foto": "portatif-tuvalet.jpg",
+  "fotoYazari": "David Shankbone",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Porta_Potty_by_David_Shankbone.jpg"
+ },
+ {
+  "ad": "Çamaşır suyu",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "klor"
+  ],
+  "foto": "camasir-suyu.jpg",
+  "fotoYazari": "Adina Firestone",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Clorox_Bleach_products.jpg"
+ },
+ {
+  "ad": "Lens solüsyonu",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "lens",
+   "kontakt lens"
+  ],
+  "foto": "lens-solusyonu.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Contactlenzen_Confortissimo.JPG"
+ },
+ {
+  "ad": "Gargara",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "ağız gargarası"
+  ],
+  "foto": "gargara.png",
+  "fotoYazari": "Nord794ub",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Mouthwash_PresiDent_2023_Russia.png"
+ },
+ {
+  "ad": "Tırnak makası",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "tirnak-makasi.jpg",
+  "fotoYazari": "Evan-Amos",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Nail-clippers-variety.jpg"
+ },
+ {
+  "ad": "Güneş kremi",
+  "kategori": "Hijyen",
+  "anahtarlar": [],
+  "foto": "gunes-kremi.jpg",
+  "fotoYazari": "Photograph by Andrew Steele (https://andrewsteele.co.uk), jointly released into the public domain by the person in the p",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Sunscreen_on_back_under_normal_and_UV_light.jpg"
+ },
+ {
+  "ad": "Sinek kovucu",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "sivrisinek kovucu",
+   "böcek kovucu"
+  ],
+  "foto": "sinek-kovucu.jpg",
+  "fotoYazari": "مانفی",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Mosquito_coil.JPG"
+ },
+ {
+  "ad": "Bulaşık deterjanı",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "deterjan"
+  ],
+  "foto": "bulasik-deterjani.jpg",
+  "fotoYazari": "M.Minderhoud",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Afwasmiddel.jpg"
+ },
+ {
+  "ad": "Kulak çubuğu",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "pamuklu çubuk"
+  ],
+  "foto": "kulak-cubugu.jpg",
+  "fotoYazari": "Aney",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:White_menbo.jpg"
+ },
+ {
+  "ad": "Nemlendirici krem",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "el kremi",
+   "krem"
+  ],
+  "foto": "nemlendirici-krem.jpg",
+  "fotoYazari": "Kiyok",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:White_Petrolatum1.jpg"
+ },
+ {
+  "ad": "Dudak kremi",
+  "kategori": "Hijyen",
+  "anahtarlar": [
+   "lip balm"
+  ],
+  "foto": "dudak-kremi.jpg",
+  "fotoYazari": "Francesca Cesa Bianchi, Milano",
+  "lisans": "CC BY-SA 3.0 it",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Homemade_lip_balm.jpg"
+ },
+ {
+  "ad": "Nakit para",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "para",
+   "nakit",
+   "kağıt para",
+   "banknot"
+  ],
+  "foto": "nakit-para.jpg",
+  "fotoYazari": "The original uploader was TheArmadillo at English Wikipedia.. Uploaded to Commons by Körnerbrötchen.",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:WalletMpegMan.jpg"
+ },
+ {
+  "ad": "Bozuk para",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "madeni para",
+   "bozukluk"
+  ],
+  "foto": "bozuk-para.jpg",
+  "fotoYazari": "Michael Sander",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Kiloware.JPG"
+ },
+ {
+  "ad": "Kimlik fotokopisi",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "kimlik",
+   "nüfus cüzdanı",
+   "kimlik kartı",
+   "fotokopi"
+  ],
+  "foto": "kimlik-fotokopisi.png",
+  "fotoYazari": "Argentina GovernmentDescription English: Official government specimen of Argentina Biometric DNI for Falkland Islands ve",
+  "lisans": "CC BY 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Biometric_Argentine_DNI_for_Citizens-Foreigners_Falkland_Islands_Seal.png"
+ },
+ {
+  "ad": "Pasaport",
+  "kategori": "Belge ve para",
+  "anahtarlar": [],
+  "foto": "pasaport.jpg",
+  "fotoYazari": "Normadic at English Wikipedia, User:Quistnix, बिजय पोख्रेल, and the PRC Government (as indicated in the file for the PRC",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg"
+ },
+ {
+  "ad": "Ehliyet",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "sürücü belgesi"
+  ],
+  "foto": "ehliyet.png",
+  "fotoYazari": "Government of Poland",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Driving_licence_Poland_2013_recto.png"
+ },
+ {
+  "ad": "Tapu fotokopisi",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "tapu",
+   "tapu senedi"
+  ],
+  "foto": "tapu-fotokopisi.jpg",
+  "fotoYazari": "Solomon203",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Fuji_Xerox_Document_Centre_505_and_Taiwan_Xerox_Walk-In_120D_at_ROC_National_Central_Library_20101211.jpg"
+ },
+ {
+  "ad": "Sigorta poliçesi",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "dask poliçesi",
+   "dask",
+   "poliçe",
+   "sigorta"
+  ],
+  "foto": "sigorta-policesi.jpg",
+  "fotoYazari": "Charles Simms",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Insurance_contract.jpg"
+ },
+ {
+  "ad": "Reçete",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "sağlık raporu",
+   "reçete fotokopisi"
+  ],
+  "foto": "recete.jpg",
+  "fotoYazari": "Psiĥedelisto",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Printed_%E2%84%9E.jpg"
+ },
+ {
+  "ad": "Aile fotoğrafı",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "fotoğraf",
+   "vesikalık"
+  ],
+  "foto": "aile-fotografi.jpg",
+  "fotoYazari": "420 xXx.MinecraftGamer.xXx 69",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Picture_of_Polaroid_image.jpg"
+ },
+ {
+  "ad": "Önemli telefonlar listesi",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "telefon listesi",
+   "acil durum kişileri",
+   "adres defteri"
+  ],
+  "foto": "onemli-telefonlar-listesi.jpg",
+  "fotoYazari": "Mx. Granger",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Address_book_1.jpg"
+ },
+ {
+  "ad": "Kredi kartı",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "banka kartı",
+   "kart"
+  ],
+  "foto": "kredi-karti.jpg",
+  "fotoYazari": "Lotus Head from Johannesburg, Gauteng, South Africa",
+  "lisans": "CC BY-SA 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg"
+ },
+ {
+  "ad": "USB bellek",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "flash bellek",
+   "usb",
+   "belge yedeği"
+  ],
+  "foto": "usb-bellek.jpg",
+  "fotoYazari": "Evan-Amos",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg"
+ },
+ {
+  "ad": "Su geçirmez belge kabı",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "kilitli poşet",
+   "belge poşeti",
+   "fermuarlı poşet"
+  ],
+  "foto": "su-gecirmez-belge-kabi.jpg",
+  "fotoYazari": "User:Mattes",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Ziplock.jpg"
+ },
+ {
+  "ad": "Kalem",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "tükenmez kalem",
+   "kurşun kalem"
+  ],
+  "foto": "kalem.jpg",
+  "fotoYazari": "Trounce",
+  "lisans": "CC BY 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:03-BICcristal2008-03-26.jpg"
+ },
+ {
+  "ad": "Defter",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "not defteri",
+   "bloknot"
+  ],
+  "foto": "defter.jpg",
+  "fotoYazari": "L.Marie",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Notebooks.jpg"
+ },
+ {
+  "ad": "Bölge haritası",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "harita",
+   "kağıt harita"
+  ],
+  "foto": "bolge-haritasi.png",
+  "fotoYazari": "Rex Parry",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Map_of_Trans-African_Highways.PNG"
+ },
+ {
+  "ad": "Diploma",
+  "kategori": "Belge ve para",
+  "anahtarlar": [
+   "diploma fotokopisi"
+  ],
+  "foto": "diploma.jpg",
+  "fotoYazari": "Millermz at English Wikipedia",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:SheepskinDiploma.jpg"
+ },
+ {
+  "ad": "Battaniye",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "yün battaniye",
+   "pike"
+  ],
+  "foto": "battaniye.jpg",
+  "fotoYazari": "RyanKola",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cutecathaha.jpg"
+ },
+ {
+  "ad": "Termal battaniye",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "isı yalıtımlı battaniye",
+   "acil durum battaniyesi",
+   "folyo battaniye",
+   "uzay battaniyesi"
+  ],
+  "foto": "termal-battaniye.jpg",
+  "fotoYazari": "No machine-readable author provided. Firetwister assumed (based on copyright claims).",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:RescueFoil.jpg"
+ },
+ {
+  "ad": "Uyku tulumu",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "tulum"
+  ],
+  "foto": "uyku-tulumu.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Israel_2_021_Sleeping_Rucksack-Tourist.jpg"
+ },
+ {
+  "ad": "Kamp matı",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "mat",
+   "şişme yatak",
+   "kamp yatağı"
+  ],
+  "foto": "kamp-mati.jpg",
+  "fotoYazari": "No machine-readable author provided. Ilkant~commonswiki assumed (based on copyright claims).",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Mattress.jpg"
+ },
+ {
+  "ad": "Yastık",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "şişme yastık"
+  ],
+  "foto": "yastik.jpg",
+  "fotoYazari": "Amin",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Pillows_on_a_hotel_bed.jpg"
+ },
+ {
+  "ad": "Yağmurluk",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "yağmur ceketi"
+  ],
+  "foto": "yagmurluk.jpg",
+  "fotoYazari": "Donni Schoenemond",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:David_Julian_Kirchner_(cropped).jpg"
+ },
+ {
+  "ad": "Panço",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "yağmur pançosu"
+  ],
+  "foto": "panco.jpg",
+  "fotoYazari": "peupleloup",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Julie_a_mis_son_poncho_(2848363220).jpg"
+ },
+ {
+  "ad": "Mont",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "ceket",
+   "kaban"
+  ],
+  "foto": "mont.jpg",
+  "fotoYazari": "Dudesleeper / Talk",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Jacket2-1.jpg"
+ },
+ {
+  "ad": "Polar",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "polar hırka",
+   "polar mont"
+  ],
+  "foto": "polar.jpg",
+  "fotoYazari": "iPowahFX Studio",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Antron_Fleece.jpg"
+ },
+ {
+  "ad": "Kazak",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "hırka"
+  ],
+  "foto": "kazak.jpg",
+  "fotoYazari": "Nils R. Barth",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Selburose-sweater.jpg"
+ },
+ {
+  "ad": "Yün çorap",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "çorap",
+   "kalın çorap"
+  ],
+  "foto": "yun-corap.jpg",
+  "fotoYazari": "Loggie-log",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:HandKnittedWhiteLaceSock.jpg"
+ },
+ {
+  "ad": "İç çamaşırı",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "yedek iç çamaşırı",
+   "külot",
+   "atlet"
+  ],
+  "foto": "ic-camasiri.jpg",
+  "fotoYazari": "Luis2492",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Boxer_002.jpg"
+ },
+ {
+  "ad": "Termal içlik",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "içlik",
+   "termal tayt"
+  ],
+  "foto": "termal-iclik.jpg",
+  "fotoYazari": "Socksguy at en.wikipedia.",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:LongJohns-20050126.jpg"
+ },
+ {
+  "ad": "Bere",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "yün bere",
+   "şapka"
+  ],
+  "foto": "bere.jpg",
+  "fotoYazari": "No machine-readable author provided. CommonsHelper2 Bot assumed (based on copyright claims).",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Entrelac-hat.jpg"
+ },
+ {
+  "ad": "Eldiven",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "yün eldiven",
+   "kışlık eldiven"
+  ],
+  "foto": "eldiven.jpg",
+  "fotoYazari": "Kippelboy",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Centre_de_Documentaci%C3%B3_Museu_T%C3%A8xtil_de_Terrassa-_Reserves-_Teixits-_Guants002.JPG"
+ },
+ {
+  "ad": "Atkı",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "boyunluk",
+   "şal"
+  ],
+  "foto": "atki.jpg",
+  "fotoYazari": "https://www.kaschmirprodukte.de",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:100%25_Kaschmir_Wolle_vonk_kaschmirprodukte.de.jpg"
+ },
+ {
+  "ad": "Bot",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "kışlık bot",
+   "yürüyüş botu",
+   "ayakkabı"
+  ],
+  "foto": "bot.jpg",
+  "fotoYazari": "Amanda Sandlin",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Wanderlust.jpg"
+ },
+ {
+  "ad": "Terlik",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [],
+  "foto": "terlik.jpg",
+  "fotoYazari": "PiccoloNamek at English Wikipedia",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Slippers.jpg"
+ },
+ {
+  "ad": "Güneş şapkası",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "kep"
+  ],
+  "foto": "gunes-sapkasi.jpg",
+  "fotoYazari": "Daniel Atun (Becerra Photographer)",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Young_Woman_in_Sun_Hat.jpg"
+ },
+ {
+  "ad": "Yedek kıyafet",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "kıyafet",
+   "eşofman"
+  ],
+  "foto": "yedek-kiyafet.jpg",
+  "fotoYazari": "Sherurcij at en.wikipedia",
+  "lisans": "Attribution",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Italian_hanging_laundry.jpg"
+ },
+ {
+  "ad": "Pijama",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [],
+  "foto": "pijama.jpg",
+  "fotoYazari": "Bilinmiyor",
+  "lisans": "Copyrighted free use",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Two_piece_pajamas.jpg"
+ },
+ {
+  "ad": "Bebek kıyafeti",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "zıbın",
+   "bebek tulumu",
+   "body"
+  ],
+  "foto": "bebek-kiyafeti.jpg",
+  "fotoYazari": "en:User:Fowler&fowler The original uploader was Fowler&fowler at English Wikipedia.",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:American_sleepers1.jpg"
+ },
+ {
+  "ad": "Reflektörlü yelek",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "yelek",
+   "ışıklı yelek"
+  ],
+  "foto": "reflektorlu-yelek.jpg",
+  "fotoYazari": "Magnus Mertens",
+  "lisans": "CC BY-SA 2.0 de",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Warnweste_gelb.jpg"
+ },
+ {
+  "ad": "Düdük",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "acil durum düdüğü"
+  ],
+  "foto": "duduk.jpg",
+  "fotoYazari": "Zephyris at English Wikipedia",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg"
+ },
+ {
+  "ad": "Çakı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "isviçre çakısı"
+  ],
+  "foto": "caki.jpg",
+  "fotoYazari": "Biso",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:My_swiss_army_knife.JPG"
+ },
+ {
+  "ad": "Çok amaçlı alet",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "multitool",
+   "pense çakı"
+  ],
+  "foto": "cok-amacli-alet.jpg",
+  "fotoYazari": "Lucasbosch",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Lezyne_Carbon_10_collage.jpg"
+ },
+ {
+  "ad": "İp",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "halat",
+   "paraşüt ipi",
+   "urgan"
+  ],
+  "foto": "ip.jpg",
+  "fotoYazari": "Ji-Elle",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cordage_en_chanvre.jpg"
+ },
+ {
+  "ad": "Koli bandı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "bant",
+   "tamir bandı",
+   "duct tape"
+  ],
+  "foto": "koli-bandi.jpg",
+  "fotoYazari": "Evan-Amos",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Duct-tape.jpg"
+ },
+ {
+  "ad": "Kablo bağı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "cırt kelepçe",
+   "plastik kelepçe"
+  ],
+  "foto": "kablo-bagi.jpg",
+  "fotoYazari": "Silverxxx (talk) Original uploader was Silverxxx at en.wikipedia",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cable_ties.jpg"
+ },
+ {
+  "ad": "Çadır",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "kamp çadırı"
+  ],
+  "foto": "cadir.jpg",
+  "fotoYazari": "Trougnouf (Benoit Brummer)",
+  "lisans": "CC BY 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg"
+ },
+ {
+  "ad": "Branda",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "naylon örtü",
+   "muşamba"
+  ],
+  "foto": "branda.jpg",
+  "fotoYazari": "Ryan Bushby(HighInBC)",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Tarpaulin_fly_tent.jpg"
+ },
+ {
+  "ad": "Pusula",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "pusula.jpg",
+  "fotoYazari": "Jacek Halicki",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:2016_Busola.JPG"
+ },
+ {
+  "ad": "İşaret aynası",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "ayna",
+   "sinyal aynası"
+  ],
+  "foto": "isaret-aynasi.jpg",
+  "fotoYazari": "Cgs",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Mirror.jpg"
+ },
+ {
+  "ad": "Kürek",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "katlanır kürek"
+  ],
+  "foto": "kurek.jpg",
+  "fotoYazari": "SvenPek",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Skovl.jpg"
+ },
+ {
+  "ad": "Kazma",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "kazma.jpg",
+  "fotoYazari": "Hyena~commonswiki",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Pickaxe.jpg"
+ },
+ {
+  "ad": "Levye",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "küskü",
+   "kaldıraç"
+  ],
+  "foto": "levye.jpg",
+  "fotoYazari": "Juha Kämäräinen",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Crowbar_without_haft.jpg"
+ },
+ {
+  "ad": "Çekiç",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "cekic.jpg",
+  "fotoYazari": "Santeri Viinamäki",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Magnum_25116_claw_hammer_(cropped,_dust_removed).jpg"
+ },
+ {
+  "ad": "Tornavida",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "tornavida.jpg",
+  "fotoYazari": "Fcb981 at English Wikipedia",
+  "lisans": "CC BY 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Screw_Driver_display.jpg"
+ },
+ {
+  "ad": "Pense",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "pense.jpg",
+  "fotoYazari": "Evan-Amos",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Tool-pliers.jpg"
+ },
+ {
+  "ad": "İngiliz anahtarı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "anahtar takımı",
+   "vana anahtarı"
+  ],
+  "foto": "ingiliz-anahtari.jpg",
+  "fotoYazari": "Theresemk",
+  "lisans": "CC BY 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Adjustablewrenches.jpg"
+ },
+ {
+  "ad": "Balta",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "balta.jpg",
+  "fotoYazari": "タクナワン",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Felling_axe.jpg"
+ },
+ {
+  "ad": "Testere",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "testere.jpg",
+  "fotoYazari": "No machine-readable author provided. Mnemosine assumed (based on copyright claims).",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Pily_rozplatnice.jpg"
+ },
+ {
+  "ad": "Kamp ocağı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "portatif ocak",
+   "ocak"
+  ],
+  "foto": "kamp-ocagi.jpg",
+  "fotoYazari": "en.wikipedia.org/wiki/User:Duk",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Portable_stove.jpg"
+ },
+ {
+  "ad": "Kamp tüpü",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "gaz tüpü",
+   "kartuş tüp",
+   "tüp"
+  ],
+  "foto": "kamp-tupu.jpg",
+  "fotoYazari": "Triddle",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Compressed_gas_cylinders.mapp_and_oxygen.triddle.jpg"
+ },
+ {
+  "ad": "Çaydanlık",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "su ısıtıcı",
+   "kettle"
+  ],
+  "foto": "caydanlik.jpg",
+  "fotoYazari": "Holger Ellgaard",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg"
+ },
+ {
+  "ad": "Kamp tenceresi",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "tencere",
+   "kamp kap kacak"
+  ],
+  "foto": "kamp-tenceresi.jpg",
+  "fotoYazari": "Daderot",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:US_Army_mess_kits_-_IMG_1506.JPG"
+ },
+ {
+  "ad": "Çatal kaşık",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "kaşık",
+   "çatal",
+   "çatal bıçak"
+  ],
+  "foto": "catal-kasik.jpg",
+  "fotoYazari": "Phrontis",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Besteck_WMF_Stockholm_ca_1960er.jpg"
+ },
+ {
+  "ad": "Konserve açacağı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "açacak"
+  ],
+  "foto": "konserve-acacagi.jpg",
+  "fotoYazari": "Evan-Amos",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Kitchen-Modern-Can-Opener.jpg"
+ },
+ {
+  "ad": "Termos",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "termos.jpg",
+  "fotoYazari": "Denae Bedard",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Thermos.JPG"
+ },
+ {
+  "ad": "Karton bardak",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "bardak",
+   "plastik bardak"
+  ],
+  "foto": "karton-bardak.jpg",
+  "fotoYazari": "Augustus Binu : flickr",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Paper_cup_DS.jpg"
+ },
+ {
+  "ad": "Karton tabak",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "tabak",
+   "plastik tabak"
+  ],
+  "foto": "karton-tabak.jpg",
+  "fotoYazari": "F. Kesselring, FKuR Willich",
+  "lisans": "CC BY-SA 3.0 de",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cutlery_made_from_Cellulose_Acetate_Biograde.JPG"
+ },
+ {
+  "ad": "Yangın söndürücü",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "yangın tüpü"
+  ],
+  "foto": "yangin-sondurucu.jpg",
+  "fotoYazari": "z22",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Wheeled_fire_extinguisher.jpg"
+ },
+ {
+  "ad": "Yangın battaniyesi",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "yangin-battaniyesi.jpg",
+  "fotoYazari": "Rama",
+  "lisans": "CC BY-SA 2.0 fr",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Couverture-anti-feu-p1010028.jpg"
+ },
+ {
+  "ad": "Gaz maskesi",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "gaz-maskesi.jpg",
+  "fotoYazari": "Sgt. John Healy",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Indiana_Urban_Search_and_Rescue_Task_Force_1_suits_up_for_Vibrant_Response_2014_140722-A-PC120-205.jpg"
+ },
+ {
+  "ad": "Baret",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "kask",
+   "koruyucu kask"
+  ],
+  "foto": "baret.jpg",
+  "fotoYazari": "CEphoto, Uwe Aranas",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-04.jpg"
+ },
+ {
+  "ad": "Koruyucu gözlük",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "iş gözlüğü"
+  ],
+  "foto": "koruyucu-gozluk.jpg",
+  "fotoYazari": "Jacek Halicki",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg"
+ },
+ {
+  "ad": "Yedek gözlük",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "gözlük",
+   "numaralı gözlük"
+  ],
+  "foto": "yedek-gozluk.jpg",
+  "fotoYazari": "Jacek Halicki",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg"
+ },
+ {
+  "ad": "Güneş gözlüğü",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "gunes-gozlugu.jpg",
+  "fotoYazari": "Allef Vinicius seteales",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Allef_Vinicius_2016-10-20_(Unsplash)_(cropped).jpg"
+ },
+ {
+  "ad": "İşitme cihazı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "işitme cihazı pili"
+  ],
+  "foto": "isitme-cihazi.jpg",
+  "fotoYazari": "Jonas Bergsten",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Hearing_aid_20080620.jpg"
+ },
+ {
+  "ad": "Baston",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "yürüme bastonu"
+  ],
+  "foto": "baston.jpg",
+  "fotoYazari": "Fonquebure",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Une_canne_de_marchand_Ch%C3%A2lus.jpg"
+ },
+ {
+  "ad": "Tekerlekli sandalye",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "tekerlekli-sandalye.jpg",
+  "fotoYazari": "File:Man in wheelchair with AFO braces and crutches.jpg: Pagemaker787 derivative work: Georgfotoart",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Man_in_wheelchair_with_AFO_braces_and_crutches_b.jpg"
+ },
+ {
+  "ad": "Oyun kartı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "iskambil",
+   "kart oyunu"
+  ],
+  "foto": "oyun-karti.jpg",
+  "fotoYazari": "Ron Maijen",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:AcetoFive.JPG"
+ },
+ {
+  "ad": "Kitap",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "roman"
+  ],
+  "foto": "kitap.jpg",
+  "fotoYazari": "NYC Wanderer (Kevin Eng)",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_Lenox_Copy,_New_York_Public_Library,_2009._Pic_01.jpg"
+ },
+ {
+  "ad": "Oyuncak ayı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "oyuncak",
+   "peluş oyuncak"
+  ],
+  "foto": "oyuncak-ayi.jpg",
+  "fotoYazari": "Smithsonian Museum of Natural History",
+  "lisans": "CC BY-SA 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Teddy_bear_early_1900s_-_Smithsonian_Museum_of_Natural_History.jpg"
+ },
+ {
+  "ad": "Boyama kalemi",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "boya kalemi",
+   "pastel boya"
+  ],
+  "foto": "boyama-kalemi.jpg",
+  "fotoYazari": "Jorge Barrios",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Crayones_cera.jpg"
+ },
+ {
+  "ad": "Evcil hayvan taşıma çantası",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "kedi çantası",
+   "taşıma kafesi"
+  ],
+  "foto": "evcil-hayvan-tasima-cantasi.jpg",
+  "fotoYazari": "Tylervigen",
+  "lisans": "CC BY 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cat_in_soft_side_cat_carrier.jpg"
+ },
+ {
+  "ad": "Tasma",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "köpek tasması"
+  ],
+  "foto": "tasma.jpg",
+  "fotoYazari": "Elf at English Wikipedia",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:AmRatTerr2_wb.jpg"
+ },
+ {
+  "ad": "Yapıştırıcı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "japon yapıştırıcı",
+   "süper yapıştırıcı"
+  ],
+  "foto": "yapistirici.jpg",
+  "fotoYazari": "Babi Hijau",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:AdhesivesForHouseUse004.jpg"
+ },
+ {
+  "ad": "Dikiş seti",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "iğne iplik",
+   "dikiş iğnesi"
+  ],
+  "foto": "dikis-seti.jpg",
+  "fotoYazari": "Thamizhpparithi Maari",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:A_depiction_of_needle.JPG"
+ },
+ {
+  "ad": "Sırt çantası",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "çanta",
+   "deprem çantası",
+   "acil durum çantası"
+  ],
+  "foto": "sirt-cantasi.jpg",
+  "fotoYazari": "de:Benutzer:sjr",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Rucksack1.jpg"
+ },
+ {
+  "ad": "Bel çantası",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "bel-cantasi.jpg",
+  "fotoYazari": "No machine-readable author provided. RJFJR assumed (based on copyright claims).",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Fannypack1a.jpg"
+ },
+ {
+  "ad": "Şemsiye",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "semsiye.jpg",
+  "fotoYazari": "MONNIN Jacques",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg"
+ },
+ {
+  "ad": "Megafon",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "hoparlör"
+  ],
+  "foto": "megafon.jpg",
+  "fotoYazari": "SBudiMasdar",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Megaphone_toa.jpg"
+ },
+ {
+  "ad": "Kol saati",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "saat"
+  ],
+  "foto": "kol-saati.jpg",
+  "fotoYazari": "Camwolf12",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Rolex_Oyster_Perpetual_with_a_%22Jubliee%22_dial.jpg"
+ },
+ {
+  "ad": "Dürbün",
+  "kategori": "Diğer",
+  "anahtarlar": [],
+  "foto": "durbun.jpg",
+  "fotoYazari": "Andreas Klehr",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Binocular_with_8x_magnification_and_42_mm_lens_diameter.jpg"
+ },
+ {
+  "ad": "Ateş başlatıcı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "çakmak taşı",
+   "magnezyum çubuk"
+  ],
+  "foto": "ates-baslatici.png",
+  "fotoYazari": "AkselA",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Lighter_flint_spark_trails.png"
+ },
+ {
+  "ad": "Kova",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "katlanır kova"
+  ],
+  "foto": "kova.jpg",
+  "fotoYazari": "Wolfgang Sauber",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Gotland-Bottarve_Museumshof_07.jpg"
+ },
+ {
+  "ad": "Mandal",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "çamaşır mandalı"
+  ],
+  "foto": "mandal.jpg",
+  "fotoYazari": "Santeri Viinamäki",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Clothes_pegs_2016-05-25_02.jpg"
+ },
+ {
+  "ad": "Streç film",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "streç",
+   "gıda filmi"
+  ],
+  "foto": "strec-film.jpg",
+  "fotoYazari": "Luccadomina",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Pvc-Film.jpg"
+ },
+ {
+  "ad": "Alüminyum folyo",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "folyo"
+  ],
+  "foto": "aluminyum-folyo.jpg",
+  "fotoYazari": "MdeVicente",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Aluminio.jpg"
+ },
+ {
+  "ad": "Şarj aleti",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "şarj cihazı",
+   "telefon şarj aleti",
+   "şarj adaptörü",
+   "adaptör",
+   "şarj"
+  ],
+  "foto": "sarj-aleti.jpg",
+  "fotoYazari": "Evan-Amos",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Notebook-Computer-AC-Adapter.jpg"
+ },
+ {
+  "ad": "Üçlü priz",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "çoklu priz",
+   "grup priz",
+   "uzatma kablosu",
+   "uzatma",
+   "priz"
+  ],
+  "foto": "uclu-priz.jpg",
+  "fotoYazari": "SurgeIntern",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Tricklestar_Plug_Strip.jpg"
+ },
+ {
+  "ad": "Cep telefonu",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "telefon",
+   "akıllı telefon",
+   "cep"
+  ],
+  "foto": "cep-telefonu.jpg",
+  "fotoYazari": "Sage Ross",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg"
+ },
+ {
+  "ad": "Dizüstü bilgisayar",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "laptop",
+   "bilgisayar",
+   "notebook"
+  ],
+  "foto": "dizustu-bilgisayar.jpg",
+  "fotoYazari": "Top left: PremeditatedTop right: Tom PageBottom left and right: Maurizio Pesce",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Laptop_collage.jpg"
+ },
+ {
+  "ad": "Tablet",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "ipad",
+   "tablet bilgisayar"
+  ],
+  "foto": "tablet.jpg",
+  "fotoYazari": "Dylan240",
+  "lisans": "CC0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:12.9_iPad_Pro_1st_Gen_And_Galaxy_Tab_S8_Ultra_Size_Comparison.jpg"
+ },
+ {
+  "ad": "Kulaklık",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "kablosuz kulaklık",
+   "airpods"
+  ],
+  "foto": "kulaklik.jpg",
+  "fotoYazari": "http://muzyczny.pl",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg"
+ },
+ {
+  "ad": "Anahtar",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "ev anahtarı",
+   "yedek anahtar",
+   "anahtarlık"
+  ],
+  "foto": "anahtar.jpg",
+  "fotoYazari": "Trougnouf",
+  "lisans": "CC BY 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg"
+ },
+ {
+  "ad": "Ampul",
+  "kategori": "Pil ve aydınlatma",
+  "anahtarlar": [
+   "led ampul",
+   "lamba"
+  ],
+  "foto": "ampul.png",
+  "fotoYazari": "KMJ, alpha masking by Edokter",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Gluehlampe_01_KMJ.png"
+ },
+ {
+  "ad": "Su ısıtıcısı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "elektrikli su ısıtıcısı",
+   "elektrikli çaydanlık"
+  ],
+  "foto": "su-isiticisi.jpg",
+  "fotoYazari": "Holger Ellgaard",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg"
+ },
+ {
+  "ad": "Mutfak bıçağı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "bıçak"
+  ],
+  "foto": "mutfak-bicagi.jpg",
+  "fotoYazari": "Kagor",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cucina_012.jpg"
+ },
+ {
+  "ad": "Tişört",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "t shirt",
+   "tshirt"
+  ],
+  "foto": "tisort.jpg",
+  "fotoYazari": "Spreadshirt",
+  "lisans": "CC BY 2.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Woman_in_a_V-Neck_T-Shirt.jpg"
+ },
+ {
+  "ad": "Pantolon",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "kot pantolon",
+   "kot",
+   "eşofman altı"
+  ],
+  "foto": "pantolon.jpg",
+  "fotoYazari": "uploaded by Juanmak",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Jeans.jpg"
+ },
+ {
+  "ad": "Spor ayakkabı",
+  "kategori": "Giysi ve battaniye",
+  "anahtarlar": [
+   "sneaker",
+   "koşu ayakkabısı"
+  ],
+  "foto": "spor-ayakkabi.jpg",
+  "fotoYazari": "HI 622",
+  "lisans": "CC BY-SA 4.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg"
+ },
+ {
+  "ad": "Fotoğraf makinesi",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "kamera",
+   "fotoğraf kamerası"
+  ],
+  "foto": "fotograf-makinesi.jpg",
+  "fotoYazari": "Fir0002 (composite version by Matt57)",
+  "lisans": "GFDL 1.2",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Canon_PowerShot_A95_-_front_and_back.jpg"
+ },
+ {
+  "ad": "Duman dedektörü",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "yangın alarmı",
+   "duman alarmı"
+  ],
+  "foto": "duman-dedektoru.jpg",
+  "fotoYazari": "Tumi-1983",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG"
+ },
+ {
+  "ad": "Elektrikli ısıtıcı",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "ısıtıcı",
+   "soba",
+   "elektrik sobası"
+  ],
+  "foto": "elektrikli-isitici.jpg",
+  "fotoYazari": "aquila2664",
+  "lisans": "CC BY 2.5",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Carbon_heater.jpg"
+ },
+ {
+  "ad": "Su şişesi",
+  "kategori": "Su",
+  "anahtarlar": [
+   "pet şişe"
+  ],
+  "foto": "su-sisesi.jpg",
+  "fotoYazari": "Amraepowell",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Multi-use_water_bottle.JPG"
+ },
+ {
+  "ad": "Sigara",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "sigara paketi",
+   "tütün",
+   "paket sigara"
+  ],
+  "foto": "sigara.jpg",
+  "fotoYazari": "Augustus Binu : flickr",
+  "lisans": "CC BY-SA 3.0",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:Cigarette_DS.jpg"
+ },
+ {
+  "ad": "Elektronik sigara",
+  "kategori": "Diğer",
+  "anahtarlar": [
+   "e sigara",
+   "vape",
+   "puff"
+  ],
+  "foto": "elektronik-sigara.png",
+  "fotoYazari": "Centers for Disease Control and Prevention",
+  "lisans": "Public domain",
+  "kaynak": "https://commons.wikimedia.org/wiki/File:CDC_electronic_cigarettes_October_2015_(cropped).png"
+ }
+]
