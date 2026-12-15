@@ -97,7 +97,7 @@
 
                                 <StackPanel>
                                     <TextBlock Classes="etiket" Text="Miktar (adet) *" />
-                                    <TextBox x:Name="MiktarKutusu" PlaceholderText="Örn. 6" MaxLength="5" />
+                                    <TextBox x:Name="MiktarKutusu" PlaceholderText="Yalnızca rakam, örn. 6" MaxLength="5" />
                                 </StackPanel>
 
                                 <StackPanel Spacing="8">

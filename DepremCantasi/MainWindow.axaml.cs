@@ -25,12 +25,18 @@ public partial class MainWindow : Window
     // Bildirimi (toast) birkaç saniye sonra gizleyen zamanlayıcı.
     private readonly DispatcherTimer bildirimZamanlayici = new();
 
-    public MainWindow()
+    // Uygulama bu kurucuyla açılır: kayıtlar Belgeler klasöründeki dosyaya yazılır.
+    public MainWindow() : this(UrunDeposu.VarsayilanDosyaYolu())
+    {
+    }
+
+    // Arayüz testleri pencereyi geçici bir JSON dosyasıyla açmak için bunu kullanır.
+    public MainWindow(string dosyaYolu)
     {
         InitializeComponent();
 
         // 1) JSON dosyasından kayıtları yükle (dosya yoksa boş liste gelir).
-        depo = new UrunDeposu(UrunDeposu.VarsayilanDosyaYolu());
+        depo = new UrunDeposu(dosyaYolu);
         DosyaYoluMetni.Text = "Kayıt dosyası: " + depo.DosyaYolu;
 
         // Süre dolunca bildirimi gizle ("gorunur" sınıfını kaldırmak yeterli; animasyon stilde).
@@ -39,6 +45,12 @@ public partial class MainWindow : Window
             bildirimZamanlayici.Stop();
             Bildirim.Classes.Remove("gorunur");
         };
+
+        // Miktar alanına yalnızca rakam yazılabilsin.
+        // Tunnel: tuş, TextBox metni değiştirmeden ÖNCE burada yakalanır; harfse iptal edilir.
+        MiktarKutusu.AddHandler(TextInputEvent, MiktarKutusu_TextInput, RoutingStrategies.Tunnel);
+        // Yapıştırma gibi klavye dışı yollar için ikinci kontrol.
+        MiktarKutusu.TextChanged += MiktarKutusu_TextChanged;
 
         // 2) Açılır listeleri doldur.
         KategoriKutusu.ItemsSource = Kategoriler.Hepsi;
@@ -353,6 +365,36 @@ public partial class MainWindow : Window
         hedef.SonKullanmaTarihi = sktYok ? null : SktSecici.SelectedDate!.Value.Date;
         hedef.Not = (NotKutusu.Text ?? "").Trim();
         return hedef;
+    }
+
+    /// <summary>
+    /// Miktar kutusuna klavyeden bir karakter gelince çalışır.
+    /// Rakam değilse e.Handled = true yapılır ve karakter kutuya hiç yazılmaz.
+    /// </summary>
+    private void MiktarKutusu_TextInput(object? sender, TextInputEventArgs e)
+    {
+        if (SayiGirisi.GirisKabulEdilir(e.Text))
+            return;
+
+        e.Handled = true;
+        MesajGoster("Miktar alanına yalnızca rakam yazabilirsin (örnek: 6).", MesajTuru.Uyari);
+    }
+
+    /// <summary>
+    /// Metin her değiştiğinde (ör. "12 adet" yapıştırılınca) rakam olmayanları temizler.
+    /// </summary>
+    private void MiktarKutusu_TextChanged(object? sender, TextChangedEventArgs e)
+    {
+        string metin = MiktarKutusu.Text ?? "";
+        string temiz = SayiGirisi.SadeceRakamlar(metin);
+        if (temiz == metin)
+            return;
+
+        // Atılan karakter sayısı kadar imleci geri çek ki yazmaya kaldığı yerden devam edilsin.
+        int imlec = Math.Max(0, MiktarKutusu.CaretIndex - (metin.Length - temiz.Length));
+        MiktarKutusu.Text = temiz; // bu atama TextChanged'i tekrar tetikler; metin artık temiz olduğu için hemen döner
+        MiktarKutusu.CaretIndex = Math.Min(imlec, temiz.Length);
+        MesajGoster("Miktar alanına yalnızca rakam yazılabilir; harfler çıkarıldı.", MesajTuru.Uyari);
     }
 
     private void FormuDoldur(Urun urun)

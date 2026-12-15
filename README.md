@@ -9,7 +9,7 @@
   <a href="https://dotnet.microsoft.com/download/dotnet/8.0"><img alt=".NET 8" src="https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"></a>
   <a href="https://avaloniaui.net"><img alt="Avalonia 12.1.3" src="https://img.shields.io/badge/AVALONIA_12.1.3-8B44AC?style=for-the-badge"></a>
   <a href="https://learn.microsoft.com/dotnet/standard/serialization/system-text-json/overview"><img alt="System.Text.Json" src="https://img.shields.io/badge/SYSTEM.TEXT.JSON-1F1F1F?style=for-the-badge&logo=json&logoColor=white"></a>
-  <a href="https://xunit.net"><img alt="xUnit 42 test" src="https://img.shields.io/badge/XUNIT-42%2F42_TEST-16A34A?style=for-the-badge"></a>
+  <a href="https://xunit.net"><img alt="xUnit 68 test" src="https://img.shields.io/badge/XUNIT-68%2F68_TEST-16A34A?style=for-the-badge"></a>
   <img alt="Windows, macOS, Linux" src="https://img.shields.io/badge/WINDOWS_%7C_MACOS_%7C_LINUX-555555?style=for-the-badge">
   <img alt="BPR213 Görsel Programlama I" src="https://img.shields.io/badge/BPR213-G%C3%96RSEL_PROGRAMLAMA_I-C2410C?style=for-the-badge">
 </p>
@@ -47,7 +47,7 @@ dosyasında saklanır; internet bağlantısı ya da hesap gerekmez.
 ### Özellikler
 
 - **Kayıt işlemleri (CRUD):** ürün ekleme, listeleme, seçince ayrıntıları görme, güncelleme ve onay alarak silme
-- **Girdi doğrulama:** zorunlu alanlar, sayı olmayan ya da aralık dışı miktar, seçilmemiş veya hatalı yazılmış tarih (ör. 2207) reddedilir; tüm hatalar formun altında birlikte listelenir
+- **Girdi doğrulama:** Miktar kutusuna harf yazılamaz (tuşa basınca karakter girmez ve uyarı çıkar; "12 adet" yapıştırılırsa "12" kalır), zorunlu alanlar, sayı olmayan ya da aralık dışı miktar, seçilmemiş veya hatalı yazılmış tarih (ör. 2207) reddedilir; tüm hatalar formun altında birlikte listelenir
 - **Arama ve filtreleme:** ürün adına göre arama (Türkçe İ/ı uyumlu: "İLAÇ" araması "ilaç" kaydını bulur), **kategori** ve **durum** filtresi, tek tuşla filtreleri temizleme
 - **JSON ile saklama:** her ekleme, güncelleme ve silme anında dosyaya yazılır; uygulama yeniden açılınca son hal yüklenir
 - **Çanta hazırlık skoru:** başlıktaki halka, altı temel ihtiyaçtan kaçının **süresi geçmemiş** bir ürünle karşılandığını yüzde olarak gösterir
@@ -148,7 +148,7 @@ Durum, kalan gün ve ikon gibi her gün değişen ya da hesaplanan alanlar `[Jso
 | Yazı tipi | Inter (`Avalonia.Fonts.Inter`) |
 | Veri | .NET'in kendi `System.Text.Json` kütüphanesi, ek paket yok |
 | İkonlar | Resim dosyası yok; her kategori için koddaki bir SVG yolu (`PathIcon`) |
-| Test | xUnit 2.9, 42 test |
+| Test | xUnit 2.9, `Avalonia.Headless` (ekransız arayüz testi), 68 test |
 
 ### Nasıl çalışır
 
@@ -157,7 +157,8 @@ Durum, kalan gün ve ikon gibi her gün değişen ya da hesaplanan alanlar `[Jso
    bu Id'ye göre yapılır. Böylece filtre açıkken bile doğru kayıt silinir.
 2. **Servisler** (`Services/`): arayüzden bağımsız sınıflar. `UrunDeposu` kayıtları bellekte tutar ve
    JSON dosyasına yazar, `UrunDogrulayici` form kurallarını uygular, `UrunFiltresi` arar ve sıralar,
-   `HazirlikHesaplayici` eksik ihtiyaçları ve hazırlık yüzdesini bulur. Arayüze bağlı olmadıkları için
+   `HazirlikHesaplayici` eksik ihtiyaçları ve hazırlık yüzdesini bulur, `SayiGirisi` sayı alanına
+   yalnızca rakam girilmesini sağlar. Arayüze bağlı olmadıkları için
    pencere açılmadan test edilebilirler.
 3. **Arayüz** (`MainWindow.axaml`): XAML'deki her buton bir C# metoduna bağlıdır
    (`Click="EkleButonu_Click"`). Metot formu doğrular, depoya ekler, listeyi yeniden çizer ve bildirimi gösterir.
@@ -170,9 +171,11 @@ Durum, kalan gün ve ikon gibi her gün değişen ya da hesaplanan alanlar `[Jso
 dotnet test
 ```
 
-Beklenen sonuç: `Başarılı: 42, Başarısız: 0` (İngilizce sistemlerde `Passed: 42, Failed: 0`).
+Beklenen sonuç: `Başarılı: 68, Başarısız: 0` (İngilizce sistemlerde `Passed: 68, Failed: 0`).
 Testler JSON'a yazma ve yeniden yükleme, bozuk dosyanın yedeklenmesi, doğrulama kuralları, Türkçe
 arama, filtreler, hazırlık skoru ve "filtre açıkken doğru kaydın silinmesi" durumlarını kapsar.
+Arayüz testleri ana pencereyi ekransız açar ve Miktar kutusuna klavyeden harf göndererek kutuya
+yalnızca rakamların girdiğini doğrular.
 
 ### Proje yapısı
 
@@ -190,7 +193,8 @@ deprem-cantasi/
 │       ├── UrunDeposu.cs            # Bellekteki liste + JSON okuma/yazma (CRUD)
 │       ├── UrunDogrulayici.cs       # Form doğrulama kuralları
 │       ├── UrunFiltresi.cs          # Arama, filtre ve sıralama
-│       └── HazirlikHesaplayici.cs   # Eksik ihtiyaçlar ve hazırlık yüzdesi
+│       ├── HazirlikHesaplayici.cs   # Eksik ihtiyaçlar ve hazırlık yüzdesi
+│       └── SayiGirisi.cs            # Sayı alanına yalnızca rakam girilmesi
 ├── DepremCantasi.Tests/             # xUnit testleri
 ├── ornek-veri/urunler.json          # Sunum için hazır örnek veri
 └── docs/                            # README görselleri
@@ -225,7 +229,7 @@ cd deprem-cantasi
 dotnet run --project DepremCantasi/DepremCantasi.csproj
 ```
 
-Run the tests with `dotnet test` (42 tests). Data is saved to `Documents/DepremCantasi/urunler.json`.
+Run the tests with `dotnet test` (68 tests). Data is saved to `Documents/DepremCantasi/urunler.json`.
 To start with sample data, copy `ornek-veri/urunler.json` there.
 
 ---
