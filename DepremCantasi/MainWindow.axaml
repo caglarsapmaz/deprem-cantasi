@@ -337,7 +337,7 @@
                                             </Border>
                                             <StackPanel Grid.Column="1" Spacing="8" VerticalAlignment="Center">
                                                 <TextBlock x:Name="FotoBilgisi" FontSize="11.5" Foreground="#64748B" TextWrapping="Wrap"
-                                                           Text="Ürün adını yazınca fotoğraf kütüphaneden ya da internetten kendiliğinden gelir." />
+                                                           Text="Ürün adını yazınca fotoğrafı kendiliğinden gelir. İstersen kendi fotoğrafını da seçebilirsin." />
                                                 <StackPanel Orientation="Horizontal" Spacing="6">
                                                     <Button Classes="dugme cip" Content="Fotoğraf seç" Click="FotografSecButonu_Click" />
                                                     <Button x:Name="FotoKaldirButonu" Classes="dugme cip" Content="Kaldır"

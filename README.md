@@ -9,7 +9,7 @@
   <a href="https://dotnet.microsoft.com/download/dotnet/8.0"><img alt=".NET 8" src="https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"></a>
   <a href="https://avaloniaui.net"><img alt="Avalonia 12.1.3" src="https://img.shields.io/badge/AVALONIA_12.1.3-8B44AC?style=for-the-badge"></a>
   <a href="https://learn.microsoft.com/dotnet/standard/serialization/system-text-json/overview"><img alt="System.Text.Json" src="https://img.shields.io/badge/SYSTEM.TEXT.JSON-1F1F1F?style=for-the-badge&logo=json&logoColor=white"></a>
-  <a href="https://xunit.net"><img alt="xUnit 128 test" src="https://img.shields.io/badge/XUNIT-128%2F128_TEST-16A34A?style=for-the-badge"></a>
+  <a href="https://xunit.net"><img alt="xUnit 144 test" src="https://img.shields.io/badge/XUNIT-144%2F144_TEST-16A34A?style=for-the-badge"></a>
   <img alt="Windows, macOS, Linux" src="https://img.shields.io/badge/WINDOWS_%7C_MACOS_%7C_LINUX-555555?style=for-the-badge">
   <img alt="BPR213 Görsel Programlama I" src="https://img.shields.io/badge/BPR213-G%C3%96RSEL_PROGRAMLAMA_I-0F8A5F?style=for-the-badge">
 </p>
@@ -50,6 +50,7 @@ bilgisayardaki bir JSON dosyasında saklanır; hesap gerekmez.
 - **Ürün fotoğrafları:** ürün adı yazılınca fotoğraf kendiliğinden gelir: önce uygulamayla gelen 263 ürünlük kütüphaneden (anında), yoksa internetten (Wikipedia / Wikimedia Commons). Kullanıcı kendi fotoğrafını da seçebilir. Fotoğrafın kaynağı altında yazar. Ayrıntılar [aşağıda](#ürün-fotoğrafları-nereden-geliyor).
 - **Akıllı ürün adı:** yazarken kütüphaneden öneriler açılır; tanınan ürünün kategorisi de kendiliğinden seçilir. Türkçe ekler anlaşılır ("piller" → Pil, "suyu" → İçme suyu), ama "su ısıtıcısı" su sanılmaz
 - **Girdi doğrulama:** Miktar kutusuna harf yazılamaz (tuşa basınca karakter girmez ve uyarı çıkar; "12 adet" yapıştırılırsa "12" kalır), zorunlu alanlar, sayı olmayan ya da aralık dışı miktar, seçilmemiş veya hatalı yazılmış tarih (ör. 2207) reddedilir; tüm hatalar formun altında birlikte listelenir
+- **Çantaya uygun ürün kısıtı:** Sadece deprem çantasına konacak ürünler eklenebilir. Listede olmayan adlar ("Televizyon" gibi) ve çantaya uygun olmayan ürünler (jeneratör, laptop, su ısıtıcısı, sigara gibi) nedeniyle birlikte reddedilir
 - **Gezinme:** sol menüden **kategori**, tablonun üstündeki sekmelerden **durum** seçilir; her kategorinin yanında ürün sayısı yazar. Arama Türkçe İ/ı uyumludur ("İLAÇ" araması "ilaç" kaydını bulur). Tablo 7'şer ürünlük sayfalara bölünür
 - **Özet kartları ve hazırlık göstergesi:** toplam, süresi geçen, yakında biten ve durumu iyi ürün sayıları; tıklanınca tablo o duruma göre süzülür. Dilimli gösterge, altı temel ihtiyaçtan kaçının **süresi geçmemiş** bir ürünle karşılandığını yüzde olarak gösterir
 - **JSON ile saklama:** her ekleme, güncelleme ve silme anında dosyaya yazılır; uygulama yeniden açılınca son hal yüklenir
@@ -166,7 +167,7 @@ Fotoğraf alanları olmayan eski dosyalar da sorunsuz açılır.
 | Veri | .NET'in kendi `System.Text.Json` kütüphanesi, ek paket yok |
 | Fotoğraf arama | `HttpClient` ile Wikipedia ve Wikimedia Commons API'si (anahtarsız) |
 | İkonlar | Kategori ikonları koddaki SVG yolları (`PathIcon`); logo `Assets/logo.svg` |
-| Test | xUnit 2.9, `Avalonia.Headless` (ekransız arayüz testi), 128 test |
+| Test | xUnit 2.9, `Avalonia.Headless` (ekransız arayüz testi), 144 test |
 
 ### Nasıl çalışır
 
@@ -192,7 +193,7 @@ Fotoğraf alanları olmayan eski dosyalar da sorunsuz açılır.
 dotnet test
 ```
 
-Beklenen sonuç: `Başarılı: 128, Başarısız: 0` (İngilizce sistemlerde `Passed: 128, Failed: 0`).
+Beklenen sonuç: `Başarılı: 144, Başarısız: 0` (İngilizce sistemlerde `Passed: 144, Failed: 0`).
 Testler JSON'a yazma ve yeniden yükleme, bozuk dosyanın yedeklenmesi, doğrulama kuralları, Türkçe
 arama, filtreler, hazırlık skoru ve "filtre açıkken doğru kaydın silinmesi" durumlarını kapsar.
 Fotoğraf testleri; fotoğrafın kaydedilip silinmesini, kütüphanede her ürünün fotoğrafı ve lisansı
@@ -266,7 +267,7 @@ cd deprem-cantasi
 dotnet run --project DepremCantasi/DepremCantasi.csproj
 ```
 
-Run the tests with `dotnet test` (128 tests). Data is saved to `Documents/DepremCantasi/urunler.json`,
+Run the tests with `dotnet test` (144 tests). Data is saved to `Documents/DepremCantasi/urunler.json`,
 photos to `Documents/DepremCantasi/fotograflar/`. To start with sample data, copy `ornek-veri/urunler.json` there.
 
 ---

@@ -74,7 +74,7 @@ public partial class MainWindow : Window
 
     private const string KullaniciFotoKaynagi = "Kaynak: Senin fotoğrafın";
     private const string VarsayilanFotoBilgisi =
-        "Ürün adını yazınca fotoğraf kütüphaneden ya da internetten kendiliğinden gelir.";
+        "Ürün adını yazınca fotoğrafı kendiliğinden gelir. İstersen kendi fotoğrafını da seçebilirsin.";
 
     // Uygulama bu kurucuyla açılır: kayıtlar Belgeler klasöründeki dosyaya yazılır.
     public MainWindow() : this(UrunDeposu.VarsayilanDosyaYolu())
@@ -572,7 +572,8 @@ public partial class MainWindow : Window
             MiktarKutusu.Text,
             SktSecici.SelectedDate,
             sktYok,
-            out int miktar);
+            out int miktar,
+            kutuphane);
 
         if (hatalar.Count > 0)
         {

@@ -17,13 +17,33 @@ public static class UrunDogrulayici
     public static readonly DateTime EnErkenTarih = new(2015, 1, 1);
     public static DateTime EnGecTarih => DateTime.Today.AddYears(30);
 
+    /// <summary>
+    /// Kütüphanede tanınan ama deprem çantasına konmaması gereken ürünler ve nedenleri.
+    /// Anahtar, kütüphanedeki ürün adıdır ("laptop" yazılsa da Dizüstü bilgisayar bulunur).
+    /// </summary>
+    public static readonly Dictionary<string, string> CantayaUygunDegil = new()
+    {
+        ["Jeneratör"] = "taşınamayacak kadar büyük ve ağır",
+        ["Tekerlekli sandalye"] = "çantaya sığmaz, ihtiyaç varsa çantanın yanında hazır tutulur",
+        ["Dizüstü bilgisayar"] = "ağır ve çok yer kaplar, iletişim için telefon ve powerbank yeterli",
+        ["Su ısıtıcısı"] = "elektrikle çalışır ve deprem sonrası elektrik kesik olabilir, kamp ocağı daha uygun",
+        ["Elektrikli ısıtıcı"] = "elektrikle çalışır ve deprem sonrası elektrik kesik olabilir, termal battaniye daha uygun",
+        ["Üçlü priz"] = "elektrik kesikken işe yaramaz",
+        ["Duman dedektörü"] = "evde tavana takılır, çantada bir işe yaramaz",
+        ["Ekmek"] = "birkaç gün içinde bozulur, yerine galeta ya da kraker koyun",
+        ["Ayran"] = "serin yerde saklanmazsa kısa sürede bozulur",
+        ["Sigara"] = "temel ihtiyaç değil, gaz kaçağı olan yerde yangın çıkarabilir",
+        ["Elektronik sigara"] = "temel ihtiyaç değil ve şarj gerektirir",
+    };
+
     public static List<string> Dogrula(
         string? ad,
         string? kategori,
         string? miktarMetni,
         DateTime? sonKullanmaTarihi,
         bool sktYok,
-        out int miktar)
+        out int miktar,
+        UrunKutuphanesi? kutuphane = null)
     {
         var hatalar = new List<string>();
         miktar = 0;
@@ -34,6 +54,8 @@ public static class UrunDogrulayici
             hatalar.Add("Ürün adı zorunludur.");
         else if (temizAd.Length < AdEnKisa || temizAd.Length > AdEnUzun)
             hatalar.Add($"Ürün adı {AdEnKisa}-{AdEnUzun} karakter arasında olmalı.");
+        else if (kutuphane != null && kutuphane.Urunler.Count > 0)
+            CantayaUygunMu(temizAd, kutuphane, hatalar);
 
         if (string.IsNullOrWhiteSpace(kategori) || !Kategoriler.Hepsi.Contains(kategori))
             hatalar.Add("Bir kategori seçin.");
@@ -56,5 +78,18 @@ public static class UrunDogrulayici
         }
 
         return hatalar;
+    }
+
+    /// <summary>
+    /// Saçma ürünlerin eklenmesini engeller: ad, deprem çantası listesinde (kütüphanede) olmalı
+    /// ve çantaya konmayacak ürünlerden biri olmamalı. "Kalem pil", "piller" gibi yazımlar tanınır.
+    /// </summary>
+    private static void CantayaUygunMu(string ad, UrunKutuphanesi kutuphane, List<string> hatalar)
+    {
+        KutuphaneUrunu? hazir = kutuphane.Bul(ad);
+        if (hazir == null)
+            hatalar.Add($"\"{ad}\" deprem çantasına konacak ürünler arasında yok. Su, gıda, ilk yardım, pil, hijyen, belge ya da giysi gibi bir ürün yazın.");
+        else if (CantayaUygunDegil.TryGetValue(hazir.Ad, out string? neden))
+            hatalar.Add($"{hazir.Ad} deprem çantasına konmaz: {neden}.");
     }
 }
